@@ -1,0 +1,9 @@
+# Python / tool clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.stackdump
+
+# Never publish patient data from the external validation
+HSI Sensitive Data/
+ExVal_Data*.csv

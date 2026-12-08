@@ -1,0 +1,33 @@
+{
+  "description": "Factor models used for machine learning. 'owner' is the 1-based factor index of each indicator; indicators with the same 'loading' label have equal loadings. M4.1 = H3-eq of CFA_R_panelv3 (its factor 'Hematology' is called Erythroid here). M4.2 is excluded from machine learning.",
+  "log_features": ["WBC", "PLT", "PMN", "LYMPH", "MONOC", "tPSA", "fPSA", "PV", "GLU", "CRE", "ALT", "AST"],
+  "all_indicators": ["Age", "BMI", "RBC", "HGB", "WBC", "PLT", "PMN", "LYMPH", "MONOC", "tPSA", "fPSA", "PV", "GLU", "CRE", "ALT", "AST"],
+  "fmm": {
+    "K": 2,
+    "n_starts": 50,
+    "second_round": true,
+    "psi_min_eigen": 0.01,
+    "theta_min": 0.001,
+    "ll_tol": 0.01
+  },
+  "models": {
+    "M3": {
+      "indicators": ["RBC", "HGB", "tPSA", "fPSA", "ALT", "AST"],
+      "owner": [1, 1, 2, 2, 3, 3],
+      "loading": ["lam_Erythroid", "lam_Erythroid", "lam_Prostate", "lam_Prostate", "lam_Hepatic", "lam_Hepatic"],
+      "factors": ["Erythroid", "Prostate", "Hepatic"]
+    },
+    "M4": {
+      "indicators": ["RBC", "HGB", "tPSA", "fPSA", "ALT", "AST", "PMN", "MONOC"],
+      "owner": [1, 1, 2, 2, 3, 3, 4, 4],
+      "loading": ["lam_Erythroid", "lam_Erythroid", "lam_Prostate", "lam_Prostate", "lam_Hepatic", "lam_Hepatic", "lam_Leukocyte", "lam_Leukocyte"],
+      "factors": ["Erythroid", "Prostate", "Hepatic", "Leukocyte"]
+    },
+    "M4.1": {
+      "indicators": ["RBC", "HGB", "LYMPH", "tPSA", "fPSA", "ALT", "AST", "PMN", "MONOC"],
+      "owner": [1, 1, 1, 2, 2, 3, 3, 4, 4],
+      "loading": ["lam_Erythroid", "lam_Erythroid", "lam_LYMPH", "lam_Prostate", "lam_Prostate", "lam_Hepatic", "lam_Hepatic", "lam_Leukocyte", "lam_Leukocyte"],
+      "factors": ["Erythroid", "Prostate", "Hepatic", "Leukocyte"]
+    }
+  }
+}

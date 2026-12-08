@@ -1,0 +1,428 @@
+notebook,file,cell,section_heading,titles_in_code
+CFA_R_M3_M4,CFA_R_M3_M4_fig01_cell119.png,119,Distribution of the Factor scores,
+CFA_R_M3_M4,CFA_R_M3_M4_fig02_cell120.png,120,Distribution of the Factor scores,
+Calibration_Curves,Calibration_Curves_fig01_cell007.png,7,3. Cross-validation: calibration curves,"{m}, {t}"
+Calibration_Curves,Calibration_Curves_fig02_cell011.png,11,5. Test set: calibration curves,
+Calibration_Curves,Calibration_Curves_fig03_cell014.png,14,6. Summary: calibration slope and intercept side by side,
+EDA_Python,EDA_Python_fig01_cell026.png,26,Normal Q–Q plots,"Normal Q–Q plots of the indicators (training set, original units before standardizing)"
+EDA_Python,EDA_Python_fig02_cell030.png,30,Chi-square Q–Q plot of Mahalanobis distances,"Chi-square Q–Q plot of Mahalanobis distances (training set, original units)"
+EDA_Python,EDA_Python_fig03_cell034.png,34,5.4 Distributions by biopsy result,"Indicator distributions by biopsy result (training set, original units)"
+EDA_Python,EDA_Python_fig04_cell040.png,40,Assumption 1 re-checked — univariate normality after log,Normal Q\u2013Q plots after the log transformation (training set)
+EDA_Python,EDA_Python_fig05_cell043.png,43,Assumption 2 re-checked — multivariate normality after log,"Chi-square Q\u2013Q plot of Mahalanobis distances, before and after the log transformation"
+EDA_Python,EDA_Python_fig06_cell046.png,46,Distributions and skewness after the log transformation,"Indicator distributions by biopsy result, after the log transformation (training set)"
+EDA_Python,EDA_Python_fig07_cell052.png,52,Assumption 1 re-checked — univariate normality after Yeo-Johnson,Normal Q-Q plots after the Yeo-Johnson transformation (training set)
+EDA_Python,EDA_Python_fig08_cell056.png,56,Assumption 2 re-checked — multivariate normality after Yeo-Johnson,Chi-square Q-Q plot of Mahalanobis distances for the three versions of the data
+EDA_Python,EDA_Python_fig09_cell059.png,59,Distributions and skewness after Yeo-Johnson,"Indicator distributions by biopsy result, after the Yeo-Johnson transformation (training set)"
+EDA_Python,EDA_Python_fig10_cell071.png,71,The correlation matrix being diagnosed,"Pearson Correlation matrix (training set, log scale)"
+EDA_Python,EDA_Python_fig11_cell073.png,73,Spearman correlations — monotone rather than linear association,"Spearman correlation matrix (training set, identical on raw and log scales)"
+ExVal_Pred,ExVal_Pred_fig01_cell019.png,19,7. Calibration,"Exval calibration, untuned models (4 groups of patients each)"
+FMM_R_M3_M4,FMM_R_M3_M4_fig01_cell015.png,15,"4.1 The rule, fixed before looking at the results",
+FMM_R_M3_M4,FMM_R_M3_M4_fig02_cell046.png,46,7.4 Posterior-weighted histograms with the model's normal curve,
+FMM_R_M3_M4,FMM_R_M3_M4_fig03_cell046.png,46,7.4 Posterior-weighted histograms with the model's normal curve,
+FMM_R_M3_M4,FMM_R_M3_M4_fig04_cell048.png,48,7.5 Normal Q-Q plots,
+FMM_R_M3_M4,FMM_R_M3_M4_fig05_cell048.png,48,7.5 Normal Q-Q plots,
+FMM_R_M3_M4,FMM_R_M3_M4_fig06_cell050.png,50,7.6 Chi-square Q-Q plots of Mahalanobis distances,
+LPA_R_M3_M4,LPA_R_M3_M4_fig01_cell025.png,25,"5.1 The rule, fixed before looking at the results",
+LPA_R_M3_M4,LPA_R_M3_M4_fig02_cell035.png,35,6.2 Salsa effect: are the profiles parallel?,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig01_cell017.png,17,6.3 Confusion matrices,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig02_cell017.png,17,6.3 Confusion matrices,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig03_cell017.png,17,6.3 Confusion matrices,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig04_cell017.png,17,6.3 Confusion matrices,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig05_cell019.png,19,6.4 ROC curves over the outer test folds,{FS} — ROC curves of the 15 outer test folds
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig06_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig07_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig08_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig09_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig10_cell051.png,51,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, Youden threshold"
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig11_cell052.png,52,9.3 Confusion matrices and ROC curves on the test set,
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig12_cell053.png,53,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, one model per panel"
+ML_FA_M4_ElasticNet,ML_FA_M4_ElasticNet_fig13_cell057.png,57,9.4 Test set at 95% sensitivity,"{FS} — test set, 95%-sensitivity threshold"
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"GPC, {FS} — ROC curves of the 15 outer test folds"
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig07_cell039.png,39,9.1 ARD relevance (1 / length scale),
+ML_FA_M4_GPC,ML_FA_M4_GPC_fig08_cell041.png,41,9.2 Permutation importance,
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"KNN, {FS} — ROC curves of the 15 outer test folds"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig07_cell039.png,39,9.1 Permutation importance,
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig08_cell041.png,41,9.2 SHAP importance,
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig09_cell047.png,47,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned KNN — SHAP values, repeat-1 test folds"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig10_cell050.png,50,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned KNN — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig11_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig12_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig13_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig14_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig16_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig17_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_KNN,ML_FA_M4_KNN_fig18_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig01_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig02_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig03_cell015.png,15,5.4 ROC curves over the outer test folds,"Random forests, {FS} — ROC curves of the 15 outer test folds"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (95%-sensitivity threshold from OOB)"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig07_cell040.png,40,9.1 Permutation importance,
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig08_cell042.png,42,9.2 SHAP importance,
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig09_cell044.png,44,9.3 MDI (impurity) importance,
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig10_cell050.png,50,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned forest — SHAP values, repeat-1 test folds"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig11_cell053.png,53,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned forest — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig12_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig13_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig14_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig15_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig16_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig17_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig18_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_RandomForest,ML_FA_M4_RandomForest_fig19_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"XGBoost, {FS} — ROC curves of the 15 outer test folds"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig07_cell039.png,39,9.1 Permutation importance,
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig08_cell041.png,41,9.2 SHAP importance,
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig09_cell043.png,43,9.3 Gain importance,
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig10_cell049.png,49,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned XGBoost — SHAP values, repeat-1 test folds"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig11_cell052.png,52,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned XGBoost — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig12_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig13_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig14_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig16_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig17_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig18_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FA_M4_XGBoost,ML_FA_M4_XGBoost_fig19_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig01_cell017.png,17,6.3 Confusion matrices,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig02_cell017.png,17,6.3 Confusion matrices,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig03_cell017.png,17,6.3 Confusion matrices,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig04_cell017.png,17,6.3 Confusion matrices,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig05_cell019.png,19,6.4 ROC curves over the outer test folds,{FS} — ROC curves of the 15 outer test folds
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig06_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig07_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig08_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig09_cell023.png,23,6.5 Operating point at 95% sensitivity,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig10_cell053.png,53,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, Youden threshold"
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig11_cell054.png,54,9.3 Confusion matrices and ROC curves on the test set,
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig12_cell055.png,55,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, one model per panel"
+ML_FMM_M4_ElasticNet,ML_FMM_M4_ElasticNet_fig13_cell059.png,59,9.4 Test set at 95% sensitivity,"{FS} — test set, 95%-sensitivity threshold"
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"GPC, {FS} — ROC curves of the 15 outer test folds"
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig07_cell039.png,39,9.1 ARD relevance (1 / length scale),
+ML_FMM_M4_GPC,ML_FMM_M4_GPC_fig08_cell041.png,41,9.2 Permutation importance,
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"KNN, {FS} — ROC curves of the 15 outer test folds"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig07_cell039.png,39,9.1 Permutation importance,
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig08_cell041.png,41,9.2 SHAP importance,
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig09_cell047.png,47,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned KNN — SHAP values, repeat-1 test folds"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig10_cell050.png,50,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned KNN — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig11_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig12_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig13_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig14_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig16_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig17_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_KNN,ML_FMM_M4_KNN_fig18_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig01_cell014.png,14,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig02_cell014.png,14,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig03_cell016.png,16,5.4 ROC curves over the outer test folds,"Random forests, {FS} — ROC curves of the 15 outer test folds"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig04_cell033.png,33,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig05_cell033.png,33,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig06_cell035.png,35,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (95%-sensitivity threshold from OOB)"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig07_cell041.png,41,9.1 Permutation importance,
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig08_cell043.png,43,9.2 SHAP importance,
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig09_cell045.png,45,9.3 MDI (impurity) importance,
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig10_cell051.png,51,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned forest — SHAP values, repeat-1 test folds"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig11_cell054.png,54,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned forest — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig12_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig13_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig14_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig15_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig16_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig17_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig18_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_RandomForest,ML_FMM_M4_RandomForest_fig19_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"XGBoost, {FS} — ROC curves of the 15 outer test folds"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig07_cell039.png,39,9.1 Permutation importance,
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig08_cell041.png,41,9.2 SHAP importance,
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig09_cell043.png,43,9.3 Gain importance,
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig10_cell049.png,49,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned XGBoost — SHAP values, repeat-1 test folds"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig11_cell052.png,52,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned XGBoost — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig12_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig13_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig14_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig16_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig17_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig18_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_FMM_M4_XGBoost,ML_FMM_M4_XGBoost_fig19_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig01_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig02_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig03_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig04_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig05_cell017.png,17,6.4 ROC curves over the outer test folds,{FS} — ROC curves of the 15 outer test folds
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig06_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig07_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig08_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig09_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig10_cell051.png,51,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, Youden threshold"
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig11_cell052.png,52,9.3 Confusion matrices and ROC curves on the test set,
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig12_cell053.png,53,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, one model per panel"
+ML_PCA_all_ElasticNet,ML_PCA_all_ElasticNet_fig13_cell057.png,57,9.4 Test set at 95% sensitivity,"{FS} — test set, 95%-sensitivity threshold"
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"GPC, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig07_cell039.png,39,9.1 ARD relevance (1 / length scale),
+ML_PCA_all_GPC,ML_PCA_all_GPC_fig08_cell041.png,41,9.2 Permutation importance,
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"KNN, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig07_cell039.png,39,9.1 Permutation importance,
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig08_cell041.png,41,9.2 SHAP importance,
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig09_cell047.png,47,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned KNN — SHAP values, repeat-1 test folds"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig10_cell050.png,50,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned KNN — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig11_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig12_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig13_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig14_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig16_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig17_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_KNN,ML_PCA_all_KNN_fig18_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig01_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig02_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig03_cell015.png,15,5.4 ROC curves over the outer test folds,"Random forests, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (95%-sensitivity threshold from OOB)"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig07_cell040.png,40,9.1 Permutation importance,
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig08_cell042.png,42,9.2 SHAP importance,
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig09_cell044.png,44,9.3 MDI (impurity) importance,
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig10_cell050.png,50,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned forest — SHAP values, repeat-1 test folds"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig11_cell053.png,53,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned forest — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig12_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig13_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig14_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig15_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig16_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig17_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig18_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_RandomForest,ML_PCA_all_RandomForest_fig19_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"XGBoost, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig07_cell039.png,39,9.1 Permutation importance,
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig08_cell041.png,41,9.2 SHAP importance,
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig09_cell043.png,43,9.3 Gain importance,
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig10_cell049.png,49,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned XGBoost — SHAP values, repeat-1 test folds"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig11_cell052.png,52,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned XGBoost — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig12_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig13_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig14_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig16_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig17_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig18_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_all_XGBoost,ML_PCA_all_XGBoost_fig19_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig01_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig02_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig03_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig04_cell015.png,15,6.3 Confusion matrices,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig05_cell017.png,17,6.4 ROC curves over the outer test folds,{FS} — ROC curves of the 15 outer test folds
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig06_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig07_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig08_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig09_cell021.png,21,6.5 Operating point at 95% sensitivity,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig10_cell051.png,51,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, Youden threshold"
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig11_cell052.png,52,9.3 Confusion matrices and ROC curves on the test set,
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig12_cell053.png,53,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, one model per panel"
+ML_PCA_vif_ElasticNet,ML_PCA_vif_ElasticNet_fig13_cell057.png,57,9.4 Test set at 95% sensitivity,"{FS} — test set, 95%-sensitivity threshold"
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"GPC, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig07_cell039.png,39,9.1 ARD relevance (1 / length scale),
+ML_PCA_vif_GPC,ML_PCA_vif_GPC_fig08_cell041.png,41,9.2 Permutation importance,
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"KNN, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig07_cell039.png,39,9.1 Permutation importance,
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig08_cell041.png,41,9.2 SHAP importance,
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig09_cell047.png,47,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned KNN — SHAP values, repeat-1 test folds"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig10_cell050.png,50,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned KNN — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig11_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig12_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig13_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig14_cell052.png,52,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig16_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig17_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_KNN,ML_PCA_vif_KNN_fig18_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig01_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig02_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig03_cell015.png,15,5.4 ROC curves over the outer test folds,"Random forests, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (95%-sensitivity threshold from OOB)"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig07_cell040.png,40,9.1 Permutation importance,
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig08_cell042.png,42,9.2 SHAP importance,
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig09_cell044.png,44,9.3 MDI (impurity) importance,
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig10_cell050.png,50,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned forest — SHAP values, repeat-1 test folds"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig11_cell053.png,53,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned forest — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig12_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig13_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig14_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig15_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig16_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig17_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig18_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_RandomForest,ML_PCA_vif_RandomForest_fig19_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"XGBoost, {FS} — ROC curves of the 15 outer test folds"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig07_cell039.png,39,9.1 Permutation importance,
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig08_cell041.png,41,9.2 SHAP importance,
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig09_cell043.png,43,9.3 Gain importance,
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig10_cell049.png,49,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned XGBoost — SHAP values, repeat-1 test folds"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig11_cell052.png,52,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned XGBoost — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig12_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig13_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig14_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig16_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig17_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig18_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_PCA_vif_XGBoost,ML_PCA_vif_XGBoost_fig19_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig01_cell013.png,13,6.3 Confusion matrices,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig02_cell013.png,13,6.3 Confusion matrices,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig03_cell013.png,13,6.3 Confusion matrices,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig04_cell013.png,13,6.3 Confusion matrices,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig05_cell015.png,15,6.4 ROC curves over the outer test folds,{FS} — ROC curves of the 15 outer test folds
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig06_cell019.png,19,6.5 Operating point at 95% sensitivity,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig07_cell019.png,19,6.5 Operating point at 95% sensitivity,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig08_cell019.png,19,6.5 Operating point at 95% sensitivity,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig09_cell019.png,19,6.5 Operating point at 95% sensitivity,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig10_cell045.png,45,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, Youden threshold"
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig11_cell046.png,46,9.3 Confusion matrices and ROC curves on the test set,
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig12_cell047.png,47,9.3 Confusion matrices and ROC curves on the test set,"{FS} — test set, one model per panel"
+ML_raw_ElasticNet,ML_raw_ElasticNet_fig13_cell051.png,51,9.4 Test set at 95% sensitivity,"{FS} — test set, 95%-sensitivity threshold"
+ML_raw_GPC,ML_raw_GPC_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_raw_GPC,ML_raw_GPC_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_raw_GPC,ML_raw_GPC_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"GPC, {FS} — ROC curves of the 15 outer test folds"
+ML_raw_GPC,ML_raw_GPC_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_raw_GPC,ML_raw_GPC_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (Youden threshold)"
+ML_raw_GPC,ML_raw_GPC_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"GPC, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_raw_GPC,ML_raw_GPC_fig07_cell039.png,39,9.1 ARD relevance (1 / length scale),
+ML_raw_GPC,ML_raw_GPC_fig08_cell041.png,41,9.2 Permutation importance,
+ML_raw_GPC,ML_raw_GPC_fig09_cell043.png,43,9.3 Grouped permutation importance,
+ML_raw_GPC,ML_raw_GPC_fig10_cell049.png,49,10.2 Does ARD down-weight one partner of a doublet?,"{FS}, tuned GPC — ARD relevance of the doublet partners, one point per fold (15 folds)"
+ML_raw_KNN,ML_raw_KNN_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_raw_KNN,ML_raw_KNN_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_raw_KNN,ML_raw_KNN_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"KNN, {FS} — ROC curves of the 15 outer test folds"
+ML_raw_KNN,ML_raw_KNN_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_raw_KNN,ML_raw_KNN_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (Youden threshold)"
+ML_raw_KNN,ML_raw_KNN_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"KNN, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_raw_KNN,ML_raw_KNN_fig07_cell039.png,39,9.1 Permutation importance,
+ML_raw_KNN,ML_raw_KNN_fig08_cell041.png,41,9.2 SHAP importance,
+ML_raw_KNN,ML_raw_KNN_fig09_cell043.png,43,9.3 Grouped permutation importance,
+ML_raw_KNN,ML_raw_KNN_fig10_cell049.png,49,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned KNN — SHAP values, repeat-1 test folds"
+ML_raw_KNN,ML_raw_KNN_fig11_cell052.png,52,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned KNN — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_raw_KNN,ML_raw_KNN_fig12_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_KNN,ML_raw_KNN_fig13_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_KNN,ML_raw_KNN_fig14_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_KNN,ML_raw_KNN_fig15_cell054.png,54,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_KNN,ML_raw_KNN_fig16_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_KNN,ML_raw_KNN_fig17_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_KNN,ML_raw_KNN_fig18_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_KNN,ML_raw_KNN_fig19_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig01_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig02_cell013.png,13,5.3 Confusion matrices (Youden-OOB threshold; counts summed over each repeat's five test folds),
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig03_cell015.png,15,5.4 ROC curves over the outer test folds,"Random forests, {FS} — ROC curves of the 15 outer test folds"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig04_cell031.png,31,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig05_cell031.png,31,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (Youden-OOB threshold)"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig06_cell033.png,33,8.1 95% confidence intervals on the test set,"Random forests, {FS} — test set (95%-sensitivity threshold from OOB)"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig07_cell038.png,38,9.1 Permutation importance,
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig08_cell040.png,40,9.2 SHAP importance,
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig09_cell042.png,42,9.3 MDI (impurity) importance,
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig10_cell044.png,44,9.4 Grouped permutation importance,
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig11_cell050.png,50,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned forest — SHAP values, repeat-1 test folds"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig12_cell053.png,53,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned forest — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig13_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig14_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig15_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig16_cell055.png,55,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig17_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig18_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig19_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_RandomForest_OOB,ML_raw_RandomForest_OOB_fig20_cell057.png,57,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig01_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_raw_XGBoost,ML_raw_XGBoost_fig02_cell015.png,15,6.3 Confusion matrices (Youden threshold; counts summed over each repeat's five test folds),
+ML_raw_XGBoost,ML_raw_XGBoost_fig03_cell017.png,17,6.4 ROC curves over the outer test folds,"XGBoost, {FS} — ROC curves of the 15 outer test folds"
+ML_raw_XGBoost,ML_raw_XGBoost_fig04_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_raw_XGBoost,ML_raw_XGBoost_fig05_cell032.png,32,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (Youden threshold)"
+ML_raw_XGBoost,ML_raw_XGBoost_fig06_cell034.png,34,8.1 95% confidence intervals on the test set,"XGBoost, {FS} — test set (95%-sensitivity threshold from inner CV)"
+ML_raw_XGBoost,ML_raw_XGBoost_fig07_cell039.png,39,9.1 Permutation importance,
+ML_raw_XGBoost,ML_raw_XGBoost_fig08_cell041.png,41,9.2 SHAP importance,
+ML_raw_XGBoost,ML_raw_XGBoost_fig09_cell043.png,43,9.3 Gain importance,
+ML_raw_XGBoost,ML_raw_XGBoost_fig10_cell045.png,45,9.4 Grouped permutation importance,
+ML_raw_XGBoost,ML_raw_XGBoost_fig11_cell051.png,51,"11.1 Direction of effects (beeswarm, test patients of repeat 1: every development patient once)","{FS}, tuned XGBoost — SHAP values, repeat-1 test folds"
+ML_raw_XGBoost,ML_raw_XGBoost_fig12_cell054.png,54,11.2 Shape of the effects and fold consistency (dependence plots),"{FS}, tuned XGBoost — SHAP dependence of the four most important columns, repeat-1 test folds"
+ML_raw_XGBoost,ML_raw_XGBoost_fig13_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig14_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig15_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig16_cell056.png,56,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, 95%-sensitivity threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig17_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig18_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig19_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+ML_raw_XGBoost,ML_raw_XGBoost_fig20_cell058.png,58,11.3 Single-patient explanations (waterfall plots),"{g}: patient {pid} (fold {int(row.fold)})\npredicted {row.p:.3f}, Youden threshold {row.threshold:.3f}"
+NonInferiority_Test_ExVal,NonInferiority_Test_ExVal_fig01_cell011.png,11,"5. Results per model (main file, $\delta = 0.05$)","{ml_model} ({CHOICE[ml_model]}) | Paired exval AUC differences, DeLong + Rubin 95% CI (54 patients, 20 imputed copies, δ = {DELTA}); "
+NonInferiority_Tests,NonInferiority_Tests_fig01_cell009.png,9,4. Results per model,"{ml_model} ({choice[ml_model]}) | Paired CV AUC differences, corrected resampled t 95% CI (δ = {DELTA}); "
+PCA_all,PCA_all_fig01_cell009.png,9,3.1 Scree plot,"Scree plot of the 16 indicators (development set, n = 475)"
+PCA_all,PCA_all_fig02_cell015.png,15,3.4 Velicer's MAP test (cross-check),Velicer
+PCA_all,PCA_all_fig03_cell017.png,17,3.5 Cumulative variance (descriptive),Variance kept by the first k components
+PCA_all,PCA_all_fig04_cell021.png,21,4. The fitted PCA (development set),"PCA loadings, k = {K} (development set)"
+PCA_all,PCA_all_fig05_cell023.png,23,4.1 Variance kept per indicator,Variance kept per indicator (communality)
+PCA_vif,PCA_vif_fig01_cell011.png,11,4.1 Scree plot,"Scree plot of the {P} indicators with VIF > {VIF_CUTOFF} (development set, n = {N})"
+PCA_vif,PCA_vif_fig02_cell017.png,17,4.4 Velicer's MAP test (cross-check),Velicer
+PCA_vif,PCA_vif_fig03_cell019.png,19,4.5 Cumulative variance (descriptive),Variance kept by the first k components
+PCA_vif,PCA_vif_fig04_cell023.png,23,5. The fitted PCA (development set),"PCA loadings, k = {K} (development set)"
+PCA_vif,PCA_vif_fig05_cell025.png,25,5.1 Variance kept per indicator,Variance kept per indicator (communality)

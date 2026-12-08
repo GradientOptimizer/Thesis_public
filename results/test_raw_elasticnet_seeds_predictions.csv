@@ -1,0 +1,473 @@
+feature_set,model,patient_id,y,p
+raw,"elastic net, untuned",EX-286,0,0.484185249594646
+raw,"elastic net, untuned",TV-058,0,0.39133432781660743
+raw,"elastic net, untuned",EX-297,1,0.16085862887923277
+raw,"elastic net, untuned",EX-197,0,0.16469238631798058
+raw,"elastic net, untuned",TV-051,0,0.3442998818879037
+raw,"elastic net, untuned",EX-123,0,0.18815913192860886
+raw,"elastic net, untuned",EX-057,0,0.128889698372864
+raw,"elastic net, untuned",EX-162,1,0.15073067904148277
+raw,"elastic net, untuned",TV-239,0,0.08697906843181
+raw,"elastic net, untuned",TV-181,1,0.6490385403164378
+raw,"elastic net, untuned",EX-083,0,0.5904966740686027
+raw,"elastic net, untuned",TV-228,0,0.19438370959584136
+raw,"elastic net, untuned",EX-126,1,0.8865072318991666
+raw,"elastic net, untuned",EX-159,0,0.05723928526554085
+raw,"elastic net, untuned",TV-200,0,0.15965852566196875
+raw,"elastic net, untuned",TV-203,1,0.39194163622270106
+raw,"elastic net, untuned",TV-090,1,0.5233132325893362
+raw,"elastic net, untuned",TV-042,0,0.5791920495631486
+raw,"elastic net, untuned",EX-122,1,0.7543746198672907
+raw,"elastic net, untuned",TV-172,0,0.3380750331331728
+raw,"elastic net, untuned",TV-149,0,0.161369448613823
+raw,"elastic net, untuned",EX-280,1,0.5575245473236878
+raw,"elastic net, untuned",EX-093,1,0.934743077925444
+raw,"elastic net, untuned",EX-128,0,0.6312647672423185
+raw,"elastic net, untuned",TV-202,1,0.11519191063745124
+raw,"elastic net, untuned",TV-112,0,0.577416844849174
+raw,"elastic net, untuned",EX-137,0,0.07429120202982185
+raw,"elastic net, untuned",TV-253,0,0.05773229361043761
+raw,"elastic net, untuned",EX-158,0,0.4415785799747653
+raw,"elastic net, untuned",TV-118,0,0.2798839752420565
+raw,"elastic net, untuned",EX-281,0,0.0884199895619456
+raw,"elastic net, untuned",EX-052,0,0.49738457795587104
+raw,"elastic net, untuned",TV-175,0,0.09202768694593863
+raw,"elastic net, untuned",EX-195,0,0.13664471096480854
+raw,"elastic net, untuned",EX-026,1,0.2580937855686959
+raw,"elastic net, untuned",EX-174,0,0.08823954141296733
+raw,"elastic net, untuned",EX-249,0,0.1849332175855246
+raw,"elastic net, untuned",EX-160,1,0.2436323088622526
+raw,"elastic net, untuned",EX-139,0,0.7354845883509293
+raw,"elastic net, untuned",TV-056,0,0.6020747236013104
+raw,"elastic net, untuned",TV-230,0,0.3523965871868558
+raw,"elastic net, untuned",TV-283,1,0.22773007544897164
+raw,"elastic net, untuned",EX-236,0,0.2018934041983251
+raw,"elastic net, untuned",EX-181,0,0.07374927568260736
+raw,"elastic net, untuned",EX-220,1,0.7287998638395751
+raw,"elastic net, untuned",EX-213,0,0.2249416742061393
+raw,"elastic net, untuned",TV-277,1,0.8770427723299907
+raw,"elastic net, untuned",TV-155,0,0.11011907567130616
+raw,"elastic net, untuned",EX-146,0,0.12285223255872883
+raw,"elastic net, untuned",EX-094,1,0.41343884963816685
+raw,"elastic net, untuned",TV-197,1,0.9429521030161488
+raw,"elastic net, untuned",EX-238,1,0.5402020263923545
+raw,"elastic net, untuned",TV-147,0,0.6007515611049619
+raw,"elastic net, untuned",EX-155,1,0.9221786939976955
+raw,"elastic net, untuned",TV-102,0,0.8322971923673865
+raw,"elastic net, untuned",EX-091,1,0.33851783537492147
+raw,"elastic net, untuned",EX-201,0,0.1430624425313932
+raw,"elastic net, untuned",EX-028,1,0.7852132109572142
+raw,"elastic net, untuned",TV-217,1,0.6558505108022251
+raw,"elastic net, untuned",TV-234,1,0.47835221740743145
+raw,"elastic net, untuned",EX-077,1,0.691506351232434
+raw,"elastic net, untuned",TV-067,0,0.1783672666024887
+raw,"elastic net, untuned",EX-294,0,0.16573299585971354
+raw,"elastic net, untuned",TV-167,1,0.865714335046733
+raw,"elastic net, untuned",EX-239,0,0.12370573707495144
+raw,"elastic net, untuned",TV-164,1,0.14136104471128788
+raw,"elastic net, untuned",EX-101,1,0.8710454397263725
+raw,"elastic net, untuned",TV-156,1,0.568892321756512
+raw,"elastic net, untuned",EX-047,0,0.2629584012549956
+raw,"elastic net, untuned",EX-039,1,0.2830377977822442
+raw,"elastic net, untuned",TV-061,0,0.15116569476651695
+raw,"elastic net, untuned",EX-233,1,0.3151633843458128
+raw,"elastic net, untuned",TV-003,1,0.888875414009675
+raw,"elastic net, untuned",TV-219,1,0.9254989236240218
+raw,"elastic net, untuned",EX-192,1,0.39403380757116613
+raw,"elastic net, untuned",TV-046,0,0.45686162154209015
+raw,"elastic net, untuned",TV-035,1,0.10087997813523417
+raw,"elastic net, untuned",EX-261,0,0.20489548473684574
+raw,"elastic net, untuned",EX-013,0,0.3722432416445774
+raw,"elastic net, untuned",TV-134,0,0.4053691938176606
+raw,"elastic net, untuned",TV-036,0,0.14222245502561248
+raw,"elastic net, untuned",TV-012,1,0.28109523351159804
+raw,"elastic net, untuned",TV-223,0,0.3535630793694176
+raw,"elastic net, untuned",EX-279,1,0.9216161530917897
+raw,"elastic net, untuned",EX-215,1,0.647681623683177
+raw,"elastic net, untuned",TV-214,1,0.7834185908408108
+raw,"elastic net, untuned",EX-283,0,0.46238638920984654
+raw,"elastic net, untuned",TV-120,0,0.3118268263285521
+raw,"elastic net, untuned",TV-272,0,0.6040861614227113
+raw,"elastic net, untuned",EX-145,0,0.279555946026334
+raw,"elastic net, untuned",EX-250,0,0.1527229197219556
+raw,"elastic net, untuned",TV-279,0,0.5593511477407885
+raw,"elastic net, untuned",TV-017,1,0.8806181089441708
+raw,"elastic net, untuned",EX-299,1,0.8949272992982409
+raw,"elastic net, untuned",TV-055,1,0.846908740514641
+raw,"elastic net, untuned",TV-201,0,0.2104522914048489
+raw,"elastic net, untuned",EX-062,0,0.2176459897505696
+raw,"elastic net, untuned",TV-289,0,0.1713361873950506
+raw,"elastic net, untuned",EX-042,0,0.5855294173035637
+raw,"elastic net, untuned",TV-271,1,0.5459916326923331
+raw,"elastic net, untuned",EX-131,0,0.2031861885443695
+raw,"elastic net, untuned",EX-104,0,0.22175794306567892
+raw,"elastic net, untuned",EX-295,1,0.8892370219398308
+raw,"elastic net, untuned",TV-195,1,0.892842403081509
+raw,"elastic net, untuned",TV-163,0,0.2833353349703297
+raw,"elastic net, untuned",TV-010,1,0.8351743248439486
+raw,"elastic net, untuned",TV-084,1,0.6973814962338855
+raw,"elastic net, untuned",EX-058,1,0.9317513028905385
+raw,"elastic net, untuned",EX-055,0,0.3502947860004005
+raw,"elastic net, untuned",TV-129,0,0.14594552644217507
+raw,"elastic net, untuned",TV-165,1,0.3553409114034342
+raw,"elastic net, untuned",TV-037,0,0.37795708635175473
+raw,"elastic net, untuned",TV-266,1,0.233261301249277
+raw,"elastic net, untuned",EX-066,0,0.5190777103179012
+raw,"elastic net, untuned",TV-121,0,0.7384760044445898
+raw,"elastic net, untuned",TV-231,0,0.1501332394109236
+raw,"elastic net, untuned",TV-232,1,0.22031310176695934
+raw,"elastic net, untuned",TV-182,1,0.9009983943893999
+raw,"elastic net, tuned",EX-286,0,0.4921943201584482
+raw,"elastic net, tuned",TV-058,0,0.3697270338988413
+raw,"elastic net, tuned",EX-297,1,0.17905351269640002
+raw,"elastic net, tuned",EX-197,0,0.16848216598159363
+raw,"elastic net, tuned",TV-051,0,0.37376452717793635
+raw,"elastic net, tuned",EX-123,0,0.22708952540629335
+raw,"elastic net, tuned",EX-057,0,0.1386682106533992
+raw,"elastic net, tuned",EX-162,1,0.179064110483267
+raw,"elastic net, tuned",TV-239,0,0.09987859023271191
+raw,"elastic net, tuned",TV-181,1,0.6177790836141726
+raw,"elastic net, tuned",EX-083,0,0.5824814262491965
+raw,"elastic net, tuned",TV-228,0,0.19564646311072267
+raw,"elastic net, tuned",EX-126,1,0.8723957245962416
+raw,"elastic net, tuned",EX-159,0,0.0554629727280211
+raw,"elastic net, tuned",TV-200,0,0.19255039748914116
+raw,"elastic net, tuned",TV-203,1,0.39278332976275177
+raw,"elastic net, tuned",TV-090,1,0.5064617764679086
+raw,"elastic net, tuned",TV-042,0,0.5467023272977577
+raw,"elastic net, tuned",EX-122,1,0.7459902261131476
+raw,"elastic net, tuned",TV-172,0,0.4122329658375504
+raw,"elastic net, tuned",TV-149,0,0.23551807310482797
+raw,"elastic net, tuned",EX-280,1,0.5659931542149745
+raw,"elastic net, tuned",EX-093,1,0.9160206991094674
+raw,"elastic net, tuned",EX-128,0,0.6718869928814021
+raw,"elastic net, tuned",TV-202,1,0.12154216546694233
+raw,"elastic net, tuned",TV-112,0,0.5402002689589418
+raw,"elastic net, tuned",EX-137,0,0.0910802199408272
+raw,"elastic net, tuned",TV-253,0,0.07234420841199525
+raw,"elastic net, tuned",EX-158,0,0.4176400972362705
+raw,"elastic net, tuned",TV-118,0,0.2820972045935174
+raw,"elastic net, tuned",EX-281,0,0.0963342496730381
+raw,"elastic net, tuned",EX-052,0,0.4709061916193191
+raw,"elastic net, tuned",TV-175,0,0.10609686912718909
+raw,"elastic net, tuned",EX-195,0,0.14351067465895687
+raw,"elastic net, tuned",EX-026,1,0.26987789456214556
+raw,"elastic net, tuned",EX-174,0,0.10269132679263018
+raw,"elastic net, tuned",EX-249,0,0.23071999891783307
+raw,"elastic net, tuned",EX-160,1,0.2599192833621446
+raw,"elastic net, tuned",EX-139,0,0.6899770953181802
+raw,"elastic net, tuned",TV-056,0,0.5750619862898844
+raw,"elastic net, tuned",TV-230,0,0.3311173333262189
+raw,"elastic net, tuned",TV-283,1,0.28529233965675044
+raw,"elastic net, tuned",EX-236,0,0.21872801661093208
+raw,"elastic net, tuned",EX-181,0,0.08447207181398239
+raw,"elastic net, tuned",EX-220,1,0.6986084437868149
+raw,"elastic net, tuned",EX-213,0,0.22291615192230052
+raw,"elastic net, tuned",TV-277,1,0.8567057693908502
+raw,"elastic net, tuned",TV-155,0,0.13708316927097622
+raw,"elastic net, tuned",EX-146,0,0.12014318118597758
+raw,"elastic net, tuned",EX-094,1,0.42294207422764757
+raw,"elastic net, tuned",TV-197,1,0.9268350605173883
+raw,"elastic net, tuned",EX-238,1,0.5067227255948807
+raw,"elastic net, tuned",TV-147,0,0.5641642004893557
+raw,"elastic net, tuned",EX-155,1,0.9151155103345591
+raw,"elastic net, tuned",TV-102,0,0.828521930600146
+raw,"elastic net, tuned",EX-091,1,0.346702487267584
+raw,"elastic net, tuned",EX-201,0,0.16788170572299815
+raw,"elastic net, tuned",EX-028,1,0.78428329816171
+raw,"elastic net, tuned",TV-217,1,0.6434675306883413
+raw,"elastic net, tuned",TV-234,1,0.4534900060965188
+raw,"elastic net, tuned",EX-077,1,0.6718023061330446
+raw,"elastic net, tuned",TV-067,0,0.18257853352758793
+raw,"elastic net, tuned",EX-294,0,0.17627732204085908
+raw,"elastic net, tuned",TV-167,1,0.8457339289774204
+raw,"elastic net, tuned",EX-239,0,0.12779732377130648
+raw,"elastic net, tuned",TV-164,1,0.15343687855506807
+raw,"elastic net, tuned",EX-101,1,0.868571817652378
+raw,"elastic net, tuned",TV-156,1,0.5605968257799254
+raw,"elastic net, tuned",EX-047,0,0.2759763962632049
+raw,"elastic net, tuned",EX-039,1,0.29707328871335453
+raw,"elastic net, tuned",TV-061,0,0.16337402412138358
+raw,"elastic net, tuned",EX-233,1,0.32743665834790975
+raw,"elastic net, tuned",TV-003,1,0.8714627094207635
+raw,"elastic net, tuned",TV-219,1,0.9101642585571776
+raw,"elastic net, tuned",EX-192,1,0.5254129678684598
+raw,"elastic net, tuned",TV-046,0,0.45230496160595746
+raw,"elastic net, tuned",TV-035,1,0.11376555094061883
+raw,"elastic net, tuned",EX-261,0,0.216552209594169
+raw,"elastic net, tuned",EX-013,0,0.37818791836308696
+raw,"elastic net, tuned",TV-134,0,0.3818338990591663
+raw,"elastic net, tuned",TV-036,0,0.1557806367249946
+raw,"elastic net, tuned",TV-012,1,0.2675432638608954
+raw,"elastic net, tuned",TV-223,0,0.3581290881795017
+raw,"elastic net, tuned",EX-279,1,0.9052714183045089
+raw,"elastic net, tuned",EX-215,1,0.5992697789461506
+raw,"elastic net, tuned",TV-214,1,0.7756769765013961
+raw,"elastic net, tuned",EX-283,0,0.44565753293649973
+raw,"elastic net, tuned",TV-120,0,0.3226661273840925
+raw,"elastic net, tuned",TV-272,0,0.5980027003929856
+raw,"elastic net, tuned",EX-145,0,0.2667376973289334
+raw,"elastic net, tuned",EX-250,0,0.15790516853602907
+raw,"elastic net, tuned",TV-279,0,0.5260425460162417
+raw,"elastic net, tuned",TV-017,1,0.851406746546052
+raw,"elastic net, tuned",EX-299,1,0.8816017577802855
+raw,"elastic net, tuned",TV-055,1,0.8161106648578214
+raw,"elastic net, tuned",TV-201,0,0.22648013359361774
+raw,"elastic net, tuned",EX-062,0,0.2182922380739576
+raw,"elastic net, tuned",TV-289,0,0.19641097174752975
+raw,"elastic net, tuned",EX-042,0,0.5333969399832301
+raw,"elastic net, tuned",TV-271,1,0.5360408628043746
+raw,"elastic net, tuned",EX-131,0,0.22462515386498974
+raw,"elastic net, tuned",EX-104,0,0.21980427740528907
+raw,"elastic net, tuned",EX-295,1,0.871834732473956
+raw,"elastic net, tuned",TV-195,1,0.8735260173645173
+raw,"elastic net, tuned",TV-163,0,0.28721091638745816
+raw,"elastic net, tuned",TV-010,1,0.8233028907227443
+raw,"elastic net, tuned",TV-084,1,0.7114052894256512
+raw,"elastic net, tuned",EX-058,1,0.9154990782778866
+raw,"elastic net, tuned",EX-055,0,0.3300794497857122
+raw,"elastic net, tuned",TV-129,0,0.15391644041306657
+raw,"elastic net, tuned",TV-165,1,0.3539411776501368
+raw,"elastic net, tuned",TV-037,0,0.3315790445044134
+raw,"elastic net, tuned",TV-266,1,0.26091049514343545
+raw,"elastic net, tuned",EX-066,0,0.48332506842709294
+raw,"elastic net, tuned",TV-121,0,0.7296852245840357
+raw,"elastic net, tuned",TV-231,0,0.16550649523550434
+raw,"elastic net, tuned",TV-232,1,0.23557863026539358
+raw,"elastic net, tuned",TV-182,1,0.88131040011494
+raw,untuned ridge,EX-286,0,0.48208728860603345
+raw,untuned ridge,TV-058,0,0.40213605014651904
+raw,untuned ridge,EX-297,1,0.15443961674362958
+raw,untuned ridge,EX-197,0,0.16610193517463956
+raw,untuned ridge,TV-051,0,0.3358913491919816
+raw,untuned ridge,EX-123,0,0.17278881689681816
+raw,untuned ridge,EX-057,0,0.13488793971955243
+raw,untuned ridge,EX-162,1,0.14580099355164017
+raw,untuned ridge,TV-239,0,0.08806419571488462
+raw,untuned ridge,TV-181,1,0.6513567504315529
+raw,untuned ridge,EX-083,0,0.5980326239329764
+raw,untuned ridge,TV-228,0,0.18919610869059092
+raw,untuned ridge,EX-126,1,0.8873246239064435
+raw,untuned ridge,EX-159,0,0.05905407399718343
+raw,untuned ridge,TV-200,0,0.1563467882435377
+raw,untuned ridge,TV-203,1,0.39113977900373115
+raw,untuned ridge,TV-090,1,0.5301418481372477
+raw,untuned ridge,TV-042,0,0.581717126832203
+raw,untuned ridge,EX-122,1,0.7482255934217656
+raw,untuned ridge,TV-172,0,0.3240267030207917
+raw,untuned ridge,TV-149,0,0.1443340594160266
+raw,untuned ridge,EX-280,1,0.5481333095355886
+raw,untuned ridge,EX-093,1,0.9399278689503032
+raw,untuned ridge,EX-128,0,0.6214434186897874
+raw,untuned ridge,TV-202,1,0.11761411126327313
+raw,untuned ridge,TV-112,0,0.5859520258081222
+raw,untuned ridge,EX-137,0,0.07321488869565106
+raw,untuned ridge,TV-253,0,0.054910726193048306
+raw,untuned ridge,EX-158,0,0.45347384134154844
+raw,untuned ridge,TV-118,0,0.28266674640144923
+raw,untuned ridge,EX-281,0,0.08615055277468153
+raw,untuned ridge,EX-052,0,0.4891646717537128
+raw,untuned ridge,TV-175,0,0.09055637457291642
+raw,untuned ridge,EX-195,0,0.13032285525022366
+raw,untuned ridge,EX-026,1,0.25433654567453123
+raw,untuned ridge,EX-174,0,0.08564939249114475
+raw,untuned ridge,EX-249,0,0.17715145983106784
+raw,untuned ridge,EX-160,1,0.2475425659230584
+raw,untuned ridge,EX-139,0,0.7413682758402929
+raw,untuned ridge,TV-056,0,0.6054608140691388
+raw,untuned ridge,TV-230,0,0.3611315604159706
+raw,untuned ridge,TV-283,1,0.21571094474963792
+raw,untuned ridge,EX-236,0,0.19830496981149281
+raw,untuned ridge,EX-181,0,0.07364506666196088
+raw,untuned ridge,EX-220,1,0.7359786751593791
+raw,untuned ridge,EX-213,0,0.2234737793158185
+raw,untuned ridge,TV-277,1,0.8776949164681423
+raw,untuned ridge,TV-155,0,0.10860108084687485
+raw,untuned ridge,EX-146,0,0.1245627430108995
+raw,untuned ridge,EX-094,1,0.40273131336600865
+raw,untuned ridge,TV-197,1,0.9421194968242323
+raw,untuned ridge,EX-238,1,0.5365183580136144
+raw,untuned ridge,TV-147,0,0.6058729413355914
+raw,untuned ridge,EX-155,1,0.9227304471942689
+raw,untuned ridge,TV-102,0,0.8261552733476716
+raw,untuned ridge,EX-091,1,0.34114537967151576
+raw,untuned ridge,EX-201,0,0.1423620647288353
+raw,untuned ridge,EX-028,1,0.7785336505348767
+raw,untuned ridge,TV-217,1,0.6648336762090132
+raw,untuned ridge,TV-234,1,0.47958874864570883
+raw,untuned ridge,EX-077,1,0.6901173673789291
+raw,untuned ridge,TV-067,0,0.1799946495965167
+raw,untuned ridge,EX-294,0,0.16763162788930394
+raw,untuned ridge,TV-167,1,0.8693560903534105
+raw,untuned ridge,EX-239,0,0.12711994005847488
+raw,untuned ridge,TV-164,1,0.1437070888346701
+raw,untuned ridge,EX-101,1,0.8646195433901948
+raw,untuned ridge,TV-156,1,0.5717631541690849
+raw,untuned ridge,EX-047,0,0.2594606862725653
+raw,untuned ridge,EX-039,1,0.28854298560418074
+raw,untuned ridge,TV-061,0,0.14608520324369764
+raw,untuned ridge,EX-233,1,0.3135023462197476
+raw,untuned ridge,TV-003,1,0.8902729188685711
+raw,untuned ridge,TV-219,1,0.9274832694246501
+raw,untuned ridge,EX-192,1,0.3665713299275724
+raw,untuned ridge,TV-046,0,0.4635970256696592
+raw,untuned ridge,TV-035,1,0.10307798041434707
+raw,untuned ridge,EX-261,0,0.21289367840725393
+raw,untuned ridge,EX-013,0,0.38446267375452686
+raw,untuned ridge,TV-134,0,0.4206205939459862
+raw,untuned ridge,TV-036,0,0.13978510768027352
+raw,untuned ridge,TV-012,1,0.2868650643387228
+raw,untuned ridge,TV-223,0,0.36476595894525055
+raw,untuned ridge,EX-279,1,0.922587423706801
+raw,untuned ridge,EX-215,1,0.6555115399186376
+raw,untuned ridge,TV-214,1,0.7896754402818655
+raw,untuned ridge,EX-283,0,0.465088906791275
+raw,untuned ridge,TV-120,0,0.3101126784780485
+raw,untuned ridge,TV-272,0,0.6191882437443803
+raw,untuned ridge,EX-145,0,0.28715205084807244
+raw,untuned ridge,EX-250,0,0.17075001469380738
+raw,untuned ridge,TV-279,0,0.5622836117848597
+raw,untuned ridge,TV-017,1,0.8858906712122534
+raw,untuned ridge,EX-299,1,0.896728671239817
+raw,untuned ridge,TV-055,1,0.8486855248021203
+raw,untuned ridge,TV-201,0,0.20925113792274486
+raw,untuned ridge,EX-062,0,0.21815233198969336
+raw,untuned ridge,TV-289,0,0.16800049766250966
+raw,untuned ridge,EX-042,0,0.5988663534406082
+raw,untuned ridge,TV-271,1,0.5342614305401814
+raw,untuned ridge,EX-131,0,0.20630371810790868
+raw,untuned ridge,EX-104,0,0.2274970263678989
+raw,untuned ridge,EX-295,1,0.8899618558119293
+raw,untuned ridge,TV-195,1,0.8968184323448883
+raw,untuned ridge,TV-163,0,0.2875833945206251
+raw,untuned ridge,TV-010,1,0.8239245046690645
+raw,untuned ridge,TV-084,1,0.6777284919666627
+raw,untuned ridge,EX-058,1,0.9372871523248512
+raw,untuned ridge,EX-055,0,0.35999700946464835
+raw,untuned ridge,TV-129,0,0.14225723640136143
+raw,untuned ridge,TV-165,1,0.362479844225791
+raw,untuned ridge,TV-037,0,0.3873583438028508
+raw,untuned ridge,TV-266,1,0.22954564256606888
+raw,untuned ridge,EX-066,0,0.5261112569641643
+raw,untuned ridge,TV-121,0,0.7414910357405076
+raw,untuned ridge,TV-231,0,0.1500893301899665
+raw,untuned ridge,TV-232,1,0.22217145985295772
+raw,untuned ridge,TV-182,1,0.9033416512009971
+raw,unpenalized,EX-286,0,0.5052180522833304
+raw,unpenalized,TV-058,0,0.39621174829806405
+raw,unpenalized,EX-297,1,0.1288320974227751
+raw,unpenalized,EX-197,0,0.16945965534268886
+raw,unpenalized,TV-051,0,0.34726918544388347
+raw,unpenalized,EX-123,0,0.1381969541508844
+raw,unpenalized,EX-057,0,0.14392404502118528
+raw,unpenalized,EX-162,1,0.12463974164798364
+raw,unpenalized,TV-239,0,0.08929364076361054
+raw,unpenalized,TV-181,1,0.6387338748850429
+raw,unpenalized,EX-083,0,0.635776871007806
+raw,unpenalized,TV-228,0,0.17436255212442464
+raw,unpenalized,EX-126,1,0.8993099750231326
+raw,unpenalized,EX-159,0,0.0607225759124862
+raw,unpenalized,TV-200,0,0.15392783966657586
+raw,unpenalized,TV-203,1,0.3872474493061148
+raw,unpenalized,TV-090,1,0.5419442333334688
+raw,unpenalized,TV-042,0,0.6099792539302679
+raw,unpenalized,EX-122,1,0.7069847982914771
+raw,unpenalized,TV-172,0,0.2715333060441208
+raw,unpenalized,TV-149,0,0.10393195256433542
+raw,unpenalized,EX-280,1,0.5354385825057781
+raw,unpenalized,EX-093,1,0.946716685036534
+raw,unpenalized,EX-128,0,0.6064661868653124
+raw,unpenalized,TV-202,1,0.1121037978441742
+raw,unpenalized,TV-112,0,0.5958280334143278
+raw,unpenalized,EX-137,0,0.06493156040395395
+raw,unpenalized,TV-253,0,0.05014461986888468
+raw,unpenalized,EX-158,0,0.4808011924113651
+raw,unpenalized,TV-118,0,0.28005427100201297
+raw,unpenalized,EX-281,0,0.08112530579425947
+raw,unpenalized,EX-052,0,0.4469559897081522
+raw,unpenalized,TV-175,0,0.07941382650441375
+raw,unpenalized,EX-195,0,0.10551595057260162
+raw,unpenalized,EX-026,1,0.25348298776952577
+raw,unpenalized,EX-174,0,0.08395369105944551
+raw,unpenalized,EX-249,0,0.18315525252627166
+raw,unpenalized,EX-160,1,0.2306547065169811
+raw,unpenalized,EX-139,0,0.7422952031157569
+raw,unpenalized,TV-056,0,0.6250404295515417
+raw,unpenalized,TV-230,0,0.3559275574143509
+raw,unpenalized,TV-283,1,0.20813863994401877
+raw,unpenalized,EX-236,0,0.19260271830635398
+raw,unpenalized,EX-181,0,0.0748366862523673
+raw,unpenalized,EX-220,1,0.7650152012763075
+raw,unpenalized,EX-213,0,0.1949289181811851
+raw,unpenalized,TV-277,1,0.8903271004654983
+raw,unpenalized,TV-155,0,0.10263575940271043
+raw,unpenalized,EX-146,0,0.1243317410029473
+raw,unpenalized,EX-094,1,0.3766723162326659
+raw,unpenalized,TV-197,1,0.9432550476975305
+raw,unpenalized,EX-238,1,0.5386234122718974
+raw,unpenalized,TV-147,0,0.6014503123602619
+raw,unpenalized,EX-155,1,0.9253031669025888
+raw,unpenalized,TV-102,0,0.8588683275165491
+raw,unpenalized,EX-091,1,0.36303085429349646
+raw,unpenalized,EX-201,0,0.1419823112132009
+raw,unpenalized,EX-028,1,0.7812343912538576
+raw,unpenalized,TV-217,1,0.695554137607635
+raw,unpenalized,TV-234,1,0.5076648164445728
+raw,unpenalized,EX-077,1,0.70146126741026
+raw,unpenalized,TV-067,0,0.17666391660674555
+raw,unpenalized,EX-294,0,0.16535937230814707
+raw,unpenalized,TV-167,1,0.8915168160470209
+raw,unpenalized,EX-239,0,0.1300233334016229
+raw,unpenalized,TV-164,1,0.13558665032758044
+raw,unpenalized,EX-101,1,0.8482784943015523
+raw,unpenalized,TV-156,1,0.5805537619839443
+raw,unpenalized,EX-047,0,0.25405996396139996
+raw,unpenalized,EX-039,1,0.2917181871402275
+raw,unpenalized,TV-061,0,0.1418242753423535
+raw,unpenalized,EX-233,1,0.33441043613650023
+raw,unpenalized,TV-003,1,0.9039595427688737
+raw,unpenalized,TV-219,1,0.9330207420610408
+raw,unpenalized,EX-192,1,0.30934303898522414
+raw,unpenalized,TV-046,0,0.4804993408365773
+raw,unpenalized,TV-035,1,0.1063452932501634
+raw,unpenalized,EX-261,0,0.21364447068478273
+raw,unpenalized,EX-013,0,0.3917220973108379
+raw,unpenalized,TV-134,0,0.4331712231893211
+raw,unpenalized,TV-036,0,0.1279853328021069
+raw,unpenalized,TV-012,1,0.3034281021696246
+raw,unpenalized,TV-223,0,0.3911894952075833
+raw,unpenalized,EX-279,1,0.930081167280667
+raw,unpenalized,EX-215,1,0.6840806179034561
+raw,unpenalized,TV-214,1,0.8025801108120502
+raw,unpenalized,EX-283,0,0.4858267981156764
+raw,unpenalized,TV-120,0,0.29150837360029486
+raw,unpenalized,TV-272,0,0.6370998208493093
+raw,unpenalized,EX-145,0,0.2998139403255345
+raw,unpenalized,EX-250,0,0.16520552580586684
+raw,unpenalized,TV-279,0,0.5869926184645637
+raw,unpenalized,TV-017,1,0.8886759817226013
+raw,unpenalized,EX-299,1,0.8996494548302317
+raw,unpenalized,TV-055,1,0.8629535816037213
+raw,unpenalized,TV-201,0,0.19726374482799028
+raw,unpenalized,EX-062,0,0.2153934647938819
+raw,unpenalized,TV-289,0,0.1539143196904757
+raw,unpenalized,EX-042,0,0.6171879658527682
+raw,unpenalized,TV-271,1,0.5094432197006857
+raw,unpenalized,EX-131,0,0.20607902463984162
+raw,unpenalized,EX-104,0,0.23103345302304412
+raw,unpenalized,EX-295,1,0.9031755235985677
+raw,unpenalized,TV-195,1,0.9071501371135137
+raw,unpenalized,TV-163,0,0.29306870574850263
+raw,unpenalized,TV-010,1,0.8192225163299119
+raw,unpenalized,TV-084,1,0.6629959297721826
+raw,unpenalized,EX-058,1,0.9460991873442328
+raw,unpenalized,EX-055,0,0.3866035455883439
+raw,unpenalized,TV-129,0,0.13402308928189383
+raw,unpenalized,TV-165,1,0.39084626264375616
+raw,unpenalized,TV-037,0,0.4020933744582254
+raw,unpenalized,TV-266,1,0.21942537125885422
+raw,unpenalized,EX-066,0,0.5059165728782264
+raw,unpenalized,TV-121,0,0.7749422841800611
+raw,unpenalized,TV-231,0,0.14300054836940815
+raw,unpenalized,TV-232,1,0.23251380219334988
+raw,unpenalized,TV-182,1,0.9086539632124997

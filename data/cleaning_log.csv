@@ -1,0 +1,6 @@
+patient_id,column,original_value,WBC,rule
+TV-194,PMN,75.6,6.54,PMN greater than WBC
+EX-018,PMN,63.4,7.89,PMN greater than WBC
+EX-244,PMN,74.3,8.1,PMN greater than WBC
+TV-066,MONOC,6.4,3.19,MONOC greater than WBC
+EX-003,PLT,1.75,1.95,PLT below 10

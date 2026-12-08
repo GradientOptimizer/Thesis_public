@@ -1,0 +1,1 @@
+{"spec_sha256": "57545e2f93476b7be7a1c0540250fcc12ec7a2eca5a1307535c53b3aefb68c32", "patients_sha256": "c4df14500c059dd7518cc373b8c02823ac4fc91a8cc72e7b5622cd4cfce94eed", "init": {"model": "M4", "seed": 2026, "standardize": true, "strict": false, "timeout": 1800, "workers": null}}

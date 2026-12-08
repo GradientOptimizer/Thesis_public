@@ -1,0 +1,541 @@
+unit,kind,method,value,sd,model,repeat,fold
+Age,single,ARD,0.2853426679846599,,"GPC, tuned",1,1
+BMI,single,ARD,0.134846583775903,,"GPC, tuned",1,1
+RBC,single,ARD,0.0010000000000000002,,"GPC, tuned",1,1
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",1,1
+WBC,single,ARD,0.0010000000000000002,,"GPC, tuned",1,1
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,1
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",1,1
+LYMPH,single,ARD,0.004461717685472788,,"GPC, tuned",1,1
+MONOC,single,ARD,0.5013761351675753,,"GPC, tuned",1,1
+tPSA,single,ARD,0.8574207106009677,,"GPC, tuned",1,1
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",1,1
+PV,single,ARD,0.3745084767451397,,"GPC, tuned",1,1
+GLU,single,ARD,0.06248240704853669,,"GPC, tuned",1,1
+CRE,single,ARD,0.05457809578578585,,"GPC, tuned",1,1
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,1
+AST,single,ARD,0.0995825324010964,,"GPC, tuned",1,1
+Age,single,permutation,-0.00925925925925929,0.01872998824287692,"GPC, tuned",1,1
+BMI,single,permutation,0.005871725383920457,0.00991621427285463,"GPC, tuned",1,1
+RBC,single,permutation,0.0,0.0,"GPC, tuned",1,1
+HGB,single,permutation,0.0,0.0,"GPC, tuned",1,1
+WBC,single,permutation,0.0,0.0,"GPC, tuned",1,1
+PLT,single,permutation,0.0,0.0,"GPC, tuned",1,1
+PMN,single,permutation,0.0,0.0,"GPC, tuned",1,1
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",1,1
+MONOC,single,permutation,0.010433604336043279,0.016867027903735513,"GPC, tuned",1,1
+tPSA,single,permutation,0.21133694670280034,0.047447431384434684,"GPC, tuned",1,1
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",1,1
+PV,single,permutation,0.10731707317073166,0.03082282168714697,"GPC, tuned",1,1
+GLU,single,permutation,-0.008536585365853711,0.005758487768444385,"GPC, tuned",1,1
+CRE,single,permutation,-0.002574525745257528,0.0012605501769909087,"GPC, tuned",1,1
+ALT,single,permutation,0.0,0.0,"GPC, tuned",1,1
+AST,single,permutation,0.00388437217705504,0.006652509880182171,"GPC, tuned",1,1
+RBC + HGB,group,grouped permutation,0.0,0.0,"GPC, tuned",1,1
+tPSA + fPSA,group,grouped permutation,0.19593495934959343,0.04311708201621233,"GPC, tuned",1,1
+ALT + AST,group,grouped permutation,-0.006052393857271921,0.007100804764255051,"GPC, tuned",1,1
+PMN + MONOC,group,grouped permutation,0.007633242999096646,0.016862995752044235,"GPC, tuned",1,1
+Age,single,ARD,0.1117361904222048,,"GPC, tuned",1,2
+BMI,single,ARD,0.02845613181743526,,"GPC, tuned",1,2
+RBC,single,ARD,0.2627928537257172,,"GPC, tuned",1,2
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+WBC,single,ARD,0.16988288687742248,,"GPC, tuned",1,2
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+tPSA,single,ARD,0.5259466824677824,,"GPC, tuned",1,2
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+PV,single,ARD,0.33708311121046924,,"GPC, tuned",1,2
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+CRE,single,ARD,0.07645629257313033,,"GPC, tuned",1,2
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,2
+AST,single,ARD,0.06996595364647575,,"GPC, tuned",1,2
+Age,single,permutation,0.02962962962962965,0.009011314910349476,"GPC, tuned",1,2
+BMI,single,permutation,0.002800361336946733,0.001829128882684415,"GPC, tuned",1,2
+RBC,single,permutation,0.027506775067750688,0.017135020765224676,"GPC, tuned",1,2
+HGB,single,permutation,0.0,0.0,"GPC, tuned",1,2
+WBC,single,permutation,0.009756097560975608,0.009932659083941099,"GPC, tuned",1,2
+PLT,single,permutation,0.0,0.0,"GPC, tuned",1,2
+PMN,single,permutation,0.0,0.0,"GPC, tuned",1,2
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",1,2
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",1,2
+tPSA,single,permutation,0.1997289972899729,0.03414214578842269,"GPC, tuned",1,2
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",1,2
+PV,single,permutation,0.08807588075880757,0.01898213491415172,"GPC, tuned",1,2
+GLU,single,permutation,0.0,0.0,"GPC, tuned",1,2
+CRE,single,permutation,0.011788617886178887,0.004376266727539093,"GPC, tuned",1,2
+ALT,single,permutation,0.0,0.0,"GPC, tuned",1,2
+AST,single,permutation,0.006052393857271909,0.004157120109707284,"GPC, tuned",1,2
+RBC + HGB,group,grouped permutation,0.02502258355916891,0.014855946700094172,"GPC, tuned",1,2
+tPSA + fPSA,group,grouped permutation,0.21648599819331524,0.0373879292959134,"GPC, tuned",1,2
+ALT + AST,group,grouped permutation,0.00858175248419154,0.007217322983563316,"GPC, tuned",1,2
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",1,2
+Age,single,ARD,0.20968092150201298,,"GPC, tuned",1,3
+BMI,single,ARD,0.14257580798569258,,"GPC, tuned",1,3
+RBC,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+WBC,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+MONOC,single,ARD,0.42252795128568355,,"GPC, tuned",1,3
+tPSA,single,ARD,1.022553573120899,,"GPC, tuned",1,3
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+PV,single,ARD,0.4545901594169338,,"GPC, tuned",1,3
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+CRE,single,ARD,0.01954086519771577,,"GPC, tuned",1,3
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,3
+AST,single,ARD,0.07565840124368593,,"GPC, tuned",1,3
+Age,single,permutation,0.02149954832881662,0.010661311094202857,"GPC, tuned",1,3
+BMI,single,permutation,-0.0014001806684733387,0.010170015251201142,"GPC, tuned",1,3
+RBC,single,permutation,0.0,0.0,"GPC, tuned",1,3
+HGB,single,permutation,0.0,0.0,"GPC, tuned",1,3
+WBC,single,permutation,0.0,0.0,"GPC, tuned",1,3
+PLT,single,permutation,0.0,0.0,"GPC, tuned",1,3
+PMN,single,permutation,0.0,0.0,"GPC, tuned",1,3
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",1,3
+MONOC,single,permutation,0.00519421860885273,0.019511230882379726,"GPC, tuned",1,3
+tPSA,single,permutation,0.21196928635953025,0.05691098731821313,"GPC, tuned",1,3
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",1,3
+PV,single,permutation,0.09918699186991867,0.037756637232163104,"GPC, tuned",1,3
+GLU,single,permutation,0.0,0.0,"GPC, tuned",1,3
+CRE,single,permutation,0.00036133694670278385,0.0005552270073648127,"GPC, tuned",1,3
+ALT,single,permutation,0.0,0.0,"GPC, tuned",1,3
+AST,single,permutation,0.00194218608852752,0.0034335593257491252,"GPC, tuned",1,3
+RBC + HGB,group,grouped permutation,0.0,0.0,"GPC, tuned",1,3
+tPSA + fPSA,group,grouped permutation,0.19480578139114724,0.06322322860908366,"GPC, tuned",1,3
+ALT + AST,group,grouped permutation,-0.0008130081300812941,0.005073571915382616,"GPC, tuned",1,3
+PMN + MONOC,group,grouped permutation,0.006865401987353204,0.021050870842622575,"GPC, tuned",1,3
+Age,single,ARD,0.13697471271295478,,"GPC, tuned",1,4
+BMI,single,ARD,0.03713632499899034,,"GPC, tuned",1,4
+RBC,single,ARD,0.2833128002671147,,"GPC, tuned",1,4
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+WBC,single,ARD,0.1604892910071467,,"GPC, tuned",1,4
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+tPSA,single,ARD,0.42373586948541914,,"GPC, tuned",1,4
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+PV,single,ARD,0.2825276666684116,,"GPC, tuned",1,4
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+CRE,single,ARD,0.10644178570278144,,"GPC, tuned",1,4
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,4
+AST,single,ARD,0.04743655929829228,,"GPC, tuned",1,4
+Age,single,permutation,0.013821138211382178,0.014733375844362568,"GPC, tuned",1,4
+BMI,single,permutation,0.005781391147244863,0.0027826594524897465,"GPC, tuned",1,4
+RBC,single,permutation,0.002890695573622493,0.00889485204920421,"GPC, tuned",1,4
+HGB,single,permutation,0.0,0.0,"GPC, tuned",1,4
+WBC,single,permutation,0.015176151761517686,0.0063705387734335015,"GPC, tuned",1,4
+PLT,single,permutation,0.0,0.0,"GPC, tuned",1,4
+PMN,single,permutation,0.0,0.0,"GPC, tuned",1,4
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",1,4
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",1,4
+tPSA,single,permutation,0.24412827461607955,0.048248899019330216,"GPC, tuned",1,4
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",1,4
+PV,single,permutation,0.08202348690153577,0.026849183098487897,"GPC, tuned",1,4
+GLU,single,permutation,0.0,0.0,"GPC, tuned",1,4
+CRE,single,permutation,0.005826558265582748,0.009235543691938505,"GPC, tuned",1,4
+ALT,single,permutation,0.0,0.0,"GPC, tuned",1,4
+AST,single,permutation,0.0051490514905150105,0.0033476524202799693,"GPC, tuned",1,4
+RBC + HGB,group,grouped permutation,0.003161698283649583,0.01790679886950482,"GPC, tuned",1,4
+tPSA + fPSA,group,grouped permutation,0.29146341463414643,0.05266874643161854,"GPC, tuned",1,4
+ALT + AST,group,grouped permutation,0.004426377597109399,0.0044601497046156,"GPC, tuned",1,4
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",1,4
+Age,single,ARD,0.24861606089644886,,"GPC, tuned",1,5
+BMI,single,ARD,0.0558877516023049,,"GPC, tuned",1,5
+RBC,single,ARD,0.19404798697681394,,"GPC, tuned",1,5
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+WBC,single,ARD,0.1594637352887756,,"GPC, tuned",1,5
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+tPSA,single,ARD,0.4968606561269635,,"GPC, tuned",1,5
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+PV,single,ARD,0.23093581275362537,,"GPC, tuned",1,5
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+CRE,single,ARD,0.0791805490657917,,"GPC, tuned",1,5
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",1,5
+AST,single,ARD,0.04631492603715526,,"GPC, tuned",1,5
+Age,single,permutation,0.004454545454545456,0.02470003699115763,"GPC, tuned",1,5
+BMI,single,permutation,0.0041818181818181754,0.009955825294784709,"GPC, tuned",1,5
+RBC,single,permutation,0.036909090909090926,0.01557705453862102,"GPC, tuned",1,5
+HGB,single,permutation,0.0,0.0,"GPC, tuned",1,5
+WBC,single,permutation,0.021818181818181792,0.009741846912532468,"GPC, tuned",1,5
+PLT,single,permutation,0.0,0.0,"GPC, tuned",1,5
+PMN,single,permutation,0.0,0.0,"GPC, tuned",1,5
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",1,5
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",1,5
+tPSA,single,permutation,0.1472272727272727,0.04752093444246088,"GPC, tuned",1,5
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",1,5
+PV,single,permutation,0.07859090909090907,0.024683906193652665,"GPC, tuned",1,5
+GLU,single,permutation,0.0,0.0,"GPC, tuned",1,5
+CRE,single,permutation,0.012454545454545463,0.009214313933615296,"GPC, tuned",1,5
+ALT,single,permutation,0.0,0.0,"GPC, tuned",1,5
+AST,single,permutation,0.004727272727272714,0.005107656436172301,"GPC, tuned",1,5
+RBC + HGB,group,grouped permutation,0.026909090909090872,0.019132710368910275,"GPC, tuned",1,5
+tPSA + fPSA,group,grouped permutation,0.1630909090909091,0.029628709428624743,"GPC, tuned",1,5
+ALT + AST,group,grouped permutation,0.0012727272727272808,0.004996785008623614,"GPC, tuned",1,5
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",1,5
+Age,single,ARD,0.14457038467994904,,"GPC, tuned",2,1
+BMI,single,ARD,0.07411585271586894,,"GPC, tuned",2,1
+RBC,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+WBC,single,ARD,0.2466111875829728,,"GPC, tuned",2,1
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+tPSA,single,ARD,0.5260100966024992,,"GPC, tuned",2,1
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+PV,single,ARD,0.34088198192400865,,"GPC, tuned",2,1
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+CRE,single,ARD,0.051025278412815483,,"GPC, tuned",2,1
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",2,1
+AST,single,ARD,0.07984827304832977,,"GPC, tuned",2,1
+Age,single,permutation,0.02226738934055995,0.015027148465476075,"GPC, tuned",2,1
+BMI,single,permutation,0.003974706413730688,0.005907518358596798,"GPC, tuned",2,1
+RBC,single,permutation,0.0,0.0,"GPC, tuned",2,1
+HGB,single,permutation,0.0,0.0,"GPC, tuned",2,1
+WBC,single,permutation,0.0059620596205960715,0.007178904219300501,"GPC, tuned",2,1
+PLT,single,permutation,0.0,0.0,"GPC, tuned",2,1
+PMN,single,permutation,0.0,0.0,"GPC, tuned",2,1
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",2,1
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",2,1
+tPSA,single,permutation,0.29557362240289053,0.06414303319358872,"GPC, tuned",2,1
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",2,1
+PV,single,permutation,0.08974706413730792,0.0377409346540664,"GPC, tuned",2,1
+GLU,single,permutation,0.0,0.0,"GPC, tuned",2,1
+CRE,single,permutation,0.001806684733513897,0.0020311257999446213,"GPC, tuned",2,1
+ALT,single,permutation,0.0,0.0,"GPC, tuned",2,1
+AST,single,permutation,0.006413730803974571,0.006390433433246534,"GPC, tuned",2,1
+RBC + HGB,group,grouped permutation,0.0,0.0,"GPC, tuned",2,1
+tPSA + fPSA,group,grouped permutation,0.2640018066847334,0.02757394106141893,"GPC, tuned",2,1
+ALT + AST,group,grouped permutation,0.007994579945799307,0.007109896809616865,"GPC, tuned",2,1
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",2,1
+Age,single,ARD,0.20624057210241792,,"GPC, tuned",2,2
+BMI,single,ARD,0.05370549898120069,,"GPC, tuned",2,2
+RBC,single,ARD,0.2202242641672732,,"GPC, tuned",2,2
+HGB,single,ARD,0.0020250910351781643,,"GPC, tuned",2,2
+WBC,single,ARD,0.16254388198557698,,"GPC, tuned",2,2
+PLT,single,ARD,0.20259563854730106,,"GPC, tuned",2,2
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",2,2
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",2,2
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",2,2
+tPSA,single,ARD,0.7140713218124181,,"GPC, tuned",2,2
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",2,2
+PV,single,ARD,0.33105954832660567,,"GPC, tuned",2,2
+GLU,single,ARD,0.08511568743418281,,"GPC, tuned",2,2
+CRE,single,ARD,0.0672374380167634,,"GPC, tuned",2,2
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",2,2
+AST,single,ARD,0.0367424589657185,,"GPC, tuned",2,2
+Age,single,permutation,0.015266485998193368,0.024974144627956715,"GPC, tuned",2,2
+BMI,single,permutation,0.0045618789521228885,0.009198654489981492,"GPC, tuned",2,2
+RBC,single,permutation,0.03188798554652219,0.009222649255220984,"GPC, tuned",2,2
+HGB,single,permutation,0.0,0.0,"GPC, tuned",2,2
+WBC,single,permutation,0.01205962059620599,0.009063610107920476,"GPC, tuned",2,2
+PLT,single,permutation,0.008084914182475223,0.011800158790646957,"GPC, tuned",2,2
+PMN,single,permutation,0.0,0.0,"GPC, tuned",2,2
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",2,2
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",2,2
+tPSA,single,permutation,0.21878952122854564,0.048934148559292366,"GPC, tuned",2,2
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",2,2
+PV,single,permutation,0.01743450767841017,0.026889676573120087,"GPC, tuned",2,2
+GLU,single,permutation,-0.006142728093947514,0.008638879678728723,"GPC, tuned",2,2
+CRE,single,permutation,0.005962059620596249,0.003624643658128078,"GPC, tuned",2,2
+ALT,single,permutation,0.0,0.0,"GPC, tuned",2,2
+AST,single,permutation,0.0020776874435411317,0.0031162038501644936,"GPC, tuned",2,2
+RBC + HGB,group,grouped permutation,0.032204155374887154,0.0162797371777471,"GPC, tuned",2,2
+tPSA + fPSA,group,grouped permutation,0.19060523938572724,0.04683365313924827,"GPC, tuned",2,2
+ALT + AST,group,grouped permutation,0.004200542005420105,0.0035885047330157034,"GPC, tuned",2,2
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",2,2
+Age,single,ARD,0.21199916598664112,,"GPC, tuned",2,3
+BMI,single,ARD,0.08695209030524588,,"GPC, tuned",2,3
+RBC,single,ARD,0.33457412669599434,,"GPC, tuned",2,3
+HGB,single,ARD,0.0011243387963955956,,"GPC, tuned",2,3
+WBC,single,ARD,0.17508976369729332,,"GPC, tuned",2,3
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",2,3
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",2,3
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",2,3
+MONOC,single,ARD,0.2174325908266338,,"GPC, tuned",2,3
+tPSA,single,ARD,0.7513580721810473,,"GPC, tuned",2,3
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",2,3
+PV,single,ARD,0.23636354458366077,,"GPC, tuned",2,3
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",2,3
+CRE,single,ARD,0.03761959785414178,,"GPC, tuned",2,3
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",2,3
+AST,single,ARD,0.0010000000000000002,,"GPC, tuned",2,3
+Age,single,permutation,0.03152664859981934,0.014859913289957151,"GPC, tuned",2,3
+BMI,single,permutation,-0.00379403794037938,0.0059625158366599824,"GPC, tuned",2,3
+RBC,single,permutation,0.005962059620596261,0.020572728571430016,"GPC, tuned",2,3
+HGB,single,permutation,0.0,0.0,"GPC, tuned",2,3
+WBC,single,permutation,-0.00040650406504064705,0.010638430548313555,"GPC, tuned",2,3
+PLT,single,permutation,0.0,0.0,"GPC, tuned",2,3
+PMN,single,permutation,0.0,0.0,"GPC, tuned",2,3
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",2,3
+MONOC,single,permutation,0.002755194218608881,0.010053447052108498,"GPC, tuned",2,3
+tPSA,single,permutation,0.17592592592592599,0.04887994459551383,"GPC, tuned",2,3
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",2,3
+PV,single,permutation,0.10158084914182479,0.026807994306965094,"GPC, tuned",2,3
+GLU,single,permutation,0.0,0.0,"GPC, tuned",2,3
+CRE,single,permutation,0.004245709123757935,0.0024013733257906727,"GPC, tuned",2,3
+ALT,single,permutation,4.516711833785214e-05,0.00014283096929397135,"GPC, tuned",2,3
+AST,single,permutation,0.00013550135501355642,0.00021817790945784568,"GPC, tuned",2,3
+RBC + HGB,group,grouped permutation,0.010433604336043378,0.012790174582854497,"GPC, tuned",2,3
+tPSA + fPSA,group,grouped permutation,0.17962962962962964,0.029409964456938484,"GPC, tuned",2,3
+ALT + AST,group,grouped permutation,4.516711833785214e-05,0.00014283096929397135,"GPC, tuned",2,3
+PMN + MONOC,group,grouped permutation,0.00510388437217707,0.007952634323931361,"GPC, tuned",2,3
+Age,single,ARD,0.21962141415895442,,"GPC, tuned",2,4
+BMI,single,ARD,0.026928764291733447,,"GPC, tuned",2,4
+RBC,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+WBC,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+PLT,single,ARD,0.0010000341718869859,,"GPC, tuned",2,4
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+MONOC,single,ARD,0.5753159431575592,,"GPC, tuned",2,4
+tPSA,single,ARD,0.7225309533587324,,"GPC, tuned",2,4
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+PV,single,ARD,0.38308223269139685,,"GPC, tuned",2,4
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+CRE,single,ARD,0.0010000000000000002,,"GPC, tuned",2,4
+ALT,single,ARD,0.001797089161288281,,"GPC, tuned",2,4
+AST,single,ARD,0.17202580967456751,,"GPC, tuned",2,4
+Age,single,permutation,0.02168021680216813,0.026249657069247978,"GPC, tuned",2,4
+BMI,single,permutation,0.0018066847335140635,0.0020311257999446435,"GPC, tuned",2,4
+RBC,single,permutation,0.0,0.0,"GPC, tuned",2,4
+HGB,single,permutation,0.0,0.0,"GPC, tuned",2,4
+WBC,single,permutation,0.0,0.0,"GPC, tuned",2,4
+PLT,single,permutation,0.0,0.0,"GPC, tuned",2,4
+PMN,single,permutation,0.0,0.0,"GPC, tuned",2,4
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",2,4
+MONOC,single,permutation,-0.006142728093947491,0.017016544908111414,"GPC, tuned",2,4
+tPSA,single,permutation,0.1881662149954834,0.05463632565792578,"GPC, tuned",2,4
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",2,4
+PV,single,permutation,0.08473351400180679,0.03622278988750715,"GPC, tuned",2,4
+GLU,single,permutation,0.0,0.0,"GPC, tuned",2,4
+CRE,single,permutation,0.0,0.0,"GPC, tuned",2,4
+ALT,single,permutation,0.0,0.0,"GPC, tuned",2,4
+AST,single,permutation,-0.0006775067750676711,0.008227774649199096,"GPC, tuned",2,4
+RBC + HGB,group,grouped permutation,0.0,0.0,"GPC, tuned",2,4
+tPSA + fPSA,group,grouped permutation,0.1922312556458899,0.05407166249156129,"GPC, tuned",2,4
+ALT + AST,group,grouped permutation,-0.0045618789521227445,0.005337667194234253,"GPC, tuned",2,4
+PMN + MONOC,group,grouped permutation,-0.010749774164408189,0.03622879685919291,"GPC, tuned",2,4
+Age,single,ARD,0.14119824411753312,,"GPC, tuned",2,5
+BMI,single,ARD,0.0686429098461028,,"GPC, tuned",2,5
+RBC,single,ARD,0.16489782178884874,,"GPC, tuned",2,5
+HGB,single,ARD,0.215905217837938,,"GPC, tuned",2,5
+WBC,single,ARD,0.12408610532802283,,"GPC, tuned",2,5
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",2,5
+PMN,single,ARD,0.0027623608804664508,,"GPC, tuned",2,5
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",2,5
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",2,5
+tPSA,single,ARD,0.45786385323757584,,"GPC, tuned",2,5
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",2,5
+PV,single,ARD,0.3021426376788728,,"GPC, tuned",2,5
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",2,5
+CRE,single,ARD,0.10282272620468046,,"GPC, tuned",2,5
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",2,5
+AST,single,ARD,0.12979096148362115,,"GPC, tuned",2,5
+Age,single,permutation,0.013545454545454616,0.015148181451434449,"GPC, tuned",2,5
+BMI,single,permutation,0.00372727272727279,0.010195067137561844,"GPC, tuned",2,5
+RBC,single,permutation,7.771561172376095e-17,0.015863571242377375,"GPC, tuned",2,5
+HGB,single,permutation,-0.022136363636363576,0.01795189214508078,"GPC, tuned",2,5
+WBC,single,permutation,-0.0034999999999999476,0.00863516738126596,"GPC, tuned",2,5
+PLT,single,permutation,0.0,0.0,"GPC, tuned",2,5
+PMN,single,permutation,0.0,0.0,"GPC, tuned",2,5
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",2,5
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",2,5
+tPSA,single,permutation,0.19554545454545463,0.0521250879460978,"GPC, tuned",2,5
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",2,5
+PV,single,permutation,0.06259090909090917,0.0393222249337111,"GPC, tuned",2,5
+GLU,single,permutation,0.0,0.0,"GPC, tuned",2,5
+CRE,single,permutation,-0.007454545454545392,0.018869811572908204,"GPC, tuned",2,5
+ALT,single,permutation,0.0,0.0,"GPC, tuned",2,5
+AST,single,permutation,0.0004090909090910033,0.018215184031267144,"GPC, tuned",2,5
+RBC + HGB,group,grouped permutation,-0.012090909090909019,0.02272545447272145,"GPC, tuned",2,5
+tPSA + fPSA,group,grouped permutation,0.209909090909091,0.038764671087446446,"GPC, tuned",2,5
+ALT + AST,group,grouped permutation,-0.00022727272727269822,0.01652730995317559,"GPC, tuned",2,5
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",2,5
+Age,single,ARD,0.2783224985018444,,"GPC, tuned",3,1
+BMI,single,ARD,0.0927434222786617,,"GPC, tuned",3,1
+RBC,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+WBC,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+PLT,single,ARD,0.24618421375419985,,"GPC, tuned",3,1
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+MONOC,single,ARD,0.466709086295865,,"GPC, tuned",3,1
+tPSA,single,ARD,0.528326921575262,,"GPC, tuned",3,1
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+PV,single,ARD,0.3963588590041819,,"GPC, tuned",3,1
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+CRE,single,ARD,0.16427636963720194,,"GPC, tuned",3,1
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,1
+AST,single,ARD,0.0828154151509223,,"GPC, tuned",3,1
+Age,single,permutation,0.03319783197831958,0.014272380586562761,"GPC, tuned",3,1
+BMI,single,permutation,-0.00686540198735337,0.005644584813553192,"GPC, tuned",3,1
+RBC,single,permutation,0.0,0.0,"GPC, tuned",3,1
+HGB,single,permutation,0.0,0.0,"GPC, tuned",3,1
+WBC,single,permutation,0.0,0.0,"GPC, tuned",3,1
+PLT,single,permutation,-9.033423667592633e-05,0.007251163183105074,"GPC, tuned",3,1
+PMN,single,permutation,0.0,0.0,"GPC, tuned",3,1
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",3,1
+MONOC,single,permutation,0.012556458897922163,0.01523202982995336,"GPC, tuned",3,1
+tPSA,single,permutation,0.22759710930442623,0.046294986553742035,"GPC, tuned",3,1
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",3,1
+PV,single,permutation,0.0757000903342365,0.022399328847536662,"GPC, tuned",3,1
+GLU,single,permutation,0.0,0.0,"GPC, tuned",3,1
+CRE,single,permutation,-0.004065040650406715,0.010614005860894046,"GPC, tuned",3,1
+ALT,single,permutation,0.0,0.0,"GPC, tuned",3,1
+AST,single,permutation,0.0026196928635951245,0.003024661006648003,"GPC, tuned",3,1
+RBC + HGB,group,grouped permutation,0.0,0.0,"GPC, tuned",3,1
+tPSA + fPSA,group,grouped permutation,0.2093495934959348,0.053721345992119765,"GPC, tuned",3,1
+ALT + AST,group,grouped permutation,0.0017615176151760115,0.0033963884410507738,"GPC, tuned",3,1
+PMN + MONOC,group,grouped permutation,0.0030261969286357604,0.012382437327317154,"GPC, tuned",3,1
+Age,single,ARD,0.12169424708342051,,"GPC, tuned",3,2
+BMI,single,ARD,0.060539171738068935,,"GPC, tuned",3,2
+RBC,single,ARD,0.18176974367790252,,"GPC, tuned",3,2
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+WBC,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+PMN,single,ARD,0.21737744802214534,,"GPC, tuned",3,2
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+tPSA,single,ARD,0.3915942037533904,,"GPC, tuned",3,2
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+PV,single,ARD,0.21771043292544354,,"GPC, tuned",3,2
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+CRE,single,ARD,0.14945946513866198,,"GPC, tuned",3,2
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,2
+AST,single,ARD,0.052362759484225745,,"GPC, tuned",3,2
+Age,single,permutation,0.019331526648599884,0.010283829789165453,"GPC, tuned",3,2
+BMI,single,permutation,0.002258355916892585,0.0065106137640589075,"GPC, tuned",3,2
+RBC,single,permutation,0.030894308943089532,0.013329530103081156,"GPC, tuned",3,2
+HGB,single,permutation,0.0,0.0,"GPC, tuned",3,2
+WBC,single,permutation,0.0,0.0,"GPC, tuned",3,2
+PLT,single,permutation,0.0,0.0,"GPC, tuned",3,2
+PMN,single,permutation,-0.018021680216802106,0.01591132439189938,"GPC, tuned",3,2
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",3,2
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",3,2
+tPSA,single,permutation,0.157859078590786,0.04788247145300386,"GPC, tuned",3,2
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",3,2
+PV,single,permutation,0.11029810298102989,0.028371758130631683,"GPC, tuned",3,2
+GLU,single,permutation,0.0,0.0,"GPC, tuned",3,2
+CRE,single,permutation,0.018157181571815794,0.018179165074823547,"GPC, tuned",3,2
+ALT,single,permutation,0.0,0.0,"GPC, tuned",3,2
+AST,single,permutation,-0.003252032520325132,0.009675092421960352,"GPC, tuned",3,2
+RBC + HGB,group,grouped permutation,0.042908762420957626,0.01703757879967891,"GPC, tuned",3,2
+tPSA + fPSA,group,grouped permutation,0.18866305329719973,0.04235876827002831,"GPC, tuned",3,2
+ALT + AST,group,grouped permutation,-0.008536585365853578,0.010799150600248289,"GPC, tuned",3,2
+PMN + MONOC,group,grouped permutation,-0.014001806684733432,0.012158822709768109,"GPC, tuned",3,2
+Age,single,ARD,0.3056540026602598,,"GPC, tuned",3,3
+BMI,single,ARD,0.0010000000000000002,,"GPC, tuned",3,3
+RBC,single,ARD,0.2783942595724355,,"GPC, tuned",3,3
+HGB,single,ARD,0.001015109994349557,,"GPC, tuned",3,3
+WBC,single,ARD,0.001001930330676495,,"GPC, tuned",3,3
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,3
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",3,3
+LYMPH,single,ARD,0.0010026085296805849,,"GPC, tuned",3,3
+MONOC,single,ARD,0.3612578236714993,,"GPC, tuned",3,3
+tPSA,single,ARD,0.5259938530254064,,"GPC, tuned",3,3
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",3,3
+PV,single,ARD,0.3719868132657124,,"GPC, tuned",3,3
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",3,3
+CRE,single,ARD,0.1062720166682193,,"GPC, tuned",3,3
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,3
+AST,single,ARD,0.0010010655277273306,,"GPC, tuned",3,3
+Age,single,permutation,0.026196928635952986,0.013666733776465205,"GPC, tuned",3,3
+BMI,single,permutation,0.0,0.0,"GPC, tuned",3,3
+RBC,single,permutation,0.03188798554652207,0.01425958982602055,"GPC, tuned",3,3
+HGB,single,permutation,0.0,0.0,"GPC, tuned",3,3
+WBC,single,permutation,0.0,0.0,"GPC, tuned",3,3
+PLT,single,permutation,0.0,0.0,"GPC, tuned",3,3
+PMN,single,permutation,0.0,0.0,"GPC, tuned",3,3
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",3,3
+MONOC,single,permutation,0.03202348690153563,0.017427524488715762,"GPC, tuned",3,3
+tPSA,single,permutation,0.25140018066847325,0.05109064636803278,"GPC, tuned",3,3
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",3,3
+PV,single,permutation,0.09123757904245702,0.013161477492330233,"GPC, tuned",3,3
+GLU,single,permutation,0.0,0.0,"GPC, tuned",3,3
+CRE,single,permutation,-0.00411020776874439,0.006838175090789429,"GPC, tuned",3,3
+ALT,single,permutation,0.0,0.0,"GPC, tuned",3,3
+AST,single,permutation,0.0,0.0,"GPC, tuned",3,3
+RBC + HGB,group,grouped permutation,0.02466124661246606,0.013795825381556834,"GPC, tuned",3,3
+tPSA + fPSA,group,grouped permutation,0.2613369467028003,0.05136013117589468,"GPC, tuned",3,3
+ALT + AST,group,grouped permutation,0.0,0.0,"GPC, tuned",3,3
+PMN + MONOC,group,grouped permutation,0.024435411020776798,0.010125340145568717,"GPC, tuned",3,3
+Age,single,ARD,0.24284150170886212,,"GPC, tuned",3,4
+BMI,single,ARD,0.06866395002428675,,"GPC, tuned",3,4
+RBC,single,ARD,0.3768126257620639,,"GPC, tuned",3,4
+HGB,single,ARD,0.0014552246938433068,,"GPC, tuned",3,4
+WBC,single,ARD,0.23554348073116266,,"GPC, tuned",3,4
+PLT,single,ARD,0.2660763426503433,,"GPC, tuned",3,4
+PMN,single,ARD,0.0013784790311658008,,"GPC, tuned",3,4
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",3,4
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",3,4
+tPSA,single,ARD,1.0481537727584898,,"GPC, tuned",3,4
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",3,4
+PV,single,ARD,0.4000826776967189,,"GPC, tuned",3,4
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",3,4
+CRE,single,ARD,0.0010000000000000002,,"GPC, tuned",3,4
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,4
+AST,single,ARD,0.10296323588121792,,"GPC, tuned",3,4
+Age,single,permutation,0.002890695573622448,0.014699489681972988,"GPC, tuned",3,4
+BMI,single,permutation,0.0011743450767841336,0.0036520562729196356,"GPC, tuned",3,4
+RBC,single,permutation,0.002393857271906108,0.013180494677909093,"GPC, tuned",3,4
+HGB,single,permutation,0.0,0.0,"GPC, tuned",3,4
+WBC,single,permutation,0.010659439927732661,0.010859329207391374,"GPC, tuned",3,4
+PLT,single,permutation,0.01476964769647705,0.0072488182736937384,"GPC, tuned",3,4
+PMN,single,permutation,0.0,0.0,"GPC, tuned",3,4
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",3,4
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",3,4
+tPSA,single,permutation,0.2179765130984644,0.06738541170007066,"GPC, tuned",3,4
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",3,4
+PV,single,permutation,0.08437217705510394,0.025064743877189072,"GPC, tuned",3,4
+GLU,single,permutation,0.0,0.0,"GPC, tuned",3,4
+CRE,single,permutation,0.0,0.0,"GPC, tuned",3,4
+ALT,single,permutation,0.0,0.0,"GPC, tuned",3,4
+AST,single,permutation,0.009575429087624288,0.007628950767598722,"GPC, tuned",3,4
+RBC + HGB,group,grouped permutation,0.0036133694670280603,0.016861046533070325,"GPC, tuned",3,4
+tPSA + fPSA,group,grouped permutation,0.23188798554652218,0.03495012821620713,"GPC, tuned",3,4
+ALT + AST,group,grouped permutation,0.003974706413730877,0.011338456171781254,"GPC, tuned",3,4
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",3,4
+Age,single,ARD,0.15985968339778875,,"GPC, tuned",3,5
+BMI,single,ARD,0.013513239064255276,,"GPC, tuned",3,5
+RBC,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+HGB,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+WBC,single,ARD,0.18699586908908847,,"GPC, tuned",3,5
+PLT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+PMN,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+LYMPH,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+MONOC,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+tPSA,single,ARD,0.3950501462563691,,"GPC, tuned",3,5
+fPSA,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+PV,single,ARD,0.26278456966219693,,"GPC, tuned",3,5
+GLU,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+CRE,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+ALT,single,ARD,0.0010000000000000002,,"GPC, tuned",3,5
+AST,single,ARD,0.07145774729979598,,"GPC, tuned",3,5
+Age,single,permutation,0.015181818181818218,0.020636341387430732,"GPC, tuned",3,5
+BMI,single,permutation,0.0024090909090909605,0.0016878815080767938,"GPC, tuned",3,5
+RBC,single,permutation,0.0,0.0,"GPC, tuned",3,5
+HGB,single,permutation,0.0,0.0,"GPC, tuned",3,5
+WBC,single,permutation,-0.01109090909090903,0.009592716091921104,"GPC, tuned",3,5
+PLT,single,permutation,9.090909090909704e-05,0.00019165319152536926,"GPC, tuned",3,5
+PMN,single,permutation,0.0,0.0,"GPC, tuned",3,5
+LYMPH,single,permutation,0.0,0.0,"GPC, tuned",3,5
+MONOC,single,permutation,0.0,0.0,"GPC, tuned",3,5
+tPSA,single,permutation,0.18686363636363643,0.038334501120073076,"GPC, tuned",3,5
+fPSA,single,permutation,0.0,0.0,"GPC, tuned",3,5
+PV,single,permutation,0.09122727272727278,0.034911043979456394,"GPC, tuned",3,5
+GLU,single,permutation,0.00045454545454548523,0.0,"GPC, tuned",3,5
+CRE,single,permutation,0.00045454545454548523,0.0,"GPC, tuned",3,5
+ALT,single,permutation,0.0,0.0,"GPC, tuned",3,5
+AST,single,permutation,0.0019090909090909824,0.009110584768330545,"GPC, tuned",3,5
+RBC + HGB,group,grouped permutation,0.0,0.0,"GPC, tuned",3,5
+tPSA + fPSA,group,grouped permutation,0.17650000000000002,0.04839482646575084,"GPC, tuned",3,5
+ALT + AST,group,grouped permutation,-0.0006818181818181613,0.009399436319382715,"GPC, tuned",3,5
+PMN + MONOC,group,grouped permutation,0.0,0.0,"GPC, tuned",3,5

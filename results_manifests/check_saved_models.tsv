@@ -1,0 +1,61 @@
+notebook	model_file	n_test	max_abs_diff	status
+ML_FA_M4_GPC.ipynb	results/gpc_models/FA_M4_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_GPC.ipynb	results/gpc_models/FA_M4_seeds/final_untuned.joblib	118	5.551115123125783e-17	ok
+ML_FA_M4_KNN.ipynb	results/knn_models/FA_M4_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_KNN.ipynb	results/knn_models/FA_M4_seeds/final_untuned.joblib	118	0.0	ok
+ML_FA_M4_RandomForest.ipynb	results/rf_models/FA_M4_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_RandomForest.ipynb	results/rf_models/FA_M4_seeds/final_untuned.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_XGBoost.ipynb	results/xgb_models/FA_M4_seeds/final_tuned.joblib	118	2.7627563459198257e-08	ok (float noise)
+ML_FA_M4_XGBoost.ipynb	results/xgb_models/FA_M4_seeds/final_untuned.joblib	118	2.7698516813501328e-08	ok (float noise)
+ML_FMM_M4_GPC.ipynb	results/gpc_models/FMM_M4_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_FMM_M4_GPC.ipynb	results/gpc_models/FMM_M4_seeds/final_untuned.joblib	118	5.551115123125783e-17	ok
+ML_FMM_M4_KNN.ipynb	results/knn_models/FMM_M4_seeds/final_tuned.joblib	118	9.71445146547012e-17	ok
+ML_FMM_M4_KNN.ipynb	results/knn_models/FMM_M4_seeds/final_untuned.joblib	118	0.0	ok
+ML_FMM_M4_RandomForest.ipynb	results/rf_models/FMM_M4_seeds/final_tuned.joblib	118	2.220446049250313e-16	ok
+ML_FMM_M4_RandomForest.ipynb	results/rf_models/FMM_M4_seeds/final_untuned.joblib	118	8.326672684688674e-17	ok
+ML_FMM_M4_XGBoost.ipynb	results/xgb_models/FMM_M4_seeds/final_tuned.joblib	118	2.7428436299992143e-08	ok (float noise)
+ML_FMM_M4_XGBoost.ipynb	results/xgb_models/FMM_M4_seeds/final_untuned.joblib	118	2.9756164532379614e-08	ok (float noise)
+ML_PCA_all_GPC.ipynb	results/gpc_models/PCA_seeds/final_tuned.joblib	118	8.326672684688674e-17	ok
+ML_PCA_all_GPC.ipynb	results/gpc_models/PCA_seeds/final_untuned.joblib	118	8.326672684688674e-17	ok
+ML_PCA_all_KNN.ipynb	results/knn_models/PCA_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_all_KNN.ipynb	results/knn_models/PCA_seeds/final_untuned.joblib	118	0.0	ok
+ML_PCA_all_RandomForest.ipynb	results/rf_models/PCA_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_all_RandomForest.ipynb	results/rf_models/PCA_seeds/final_untuned.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_all_XGBoost.ipynb	results/xgb_models/PCA_seeds/final_tuned.joblib	118	2.9686737068601587e-08	ok (float noise)
+ML_PCA_all_XGBoost.ipynb	results/xgb_models/PCA_seeds/final_untuned.joblib	118	2.7881622344239076e-08	ok (float noise)
+ML_PCA_vif_GPC.ipynb	results/gpc_models/PCA_vif_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_vif_GPC.ipynb	results/gpc_models/PCA_vif_seeds/final_untuned.joblib	118	5.551115123125783e-17	ok
+ML_PCA_vif_KNN.ipynb	results/knn_models/PCA_vif_seeds/final_tuned.joblib	118	8.326672684688674e-17	ok
+ML_PCA_vif_KNN.ipynb	results/knn_models/PCA_vif_seeds/final_untuned.joblib	118	0.0	ok
+ML_PCA_vif_RandomForest.ipynb	results/rf_models/PCA_vif_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_vif_RandomForest.ipynb	results/rf_models/PCA_vif_seeds/final_untuned.joblib	118	8.326672684688674e-17	ok
+ML_PCA_vif_XGBoost.ipynb	results/xgb_models/PCA_vif_seeds/final_tuned.joblib	118	2.971496582127031e-08	ok (float noise)
+ML_PCA_vif_XGBoost.ipynb	results/xgb_models/PCA_vif_seeds/final_untuned.joblib	118	2.9468536388854716e-08	ok (float noise)
+ML_raw_GPC.ipynb	results/gpc_models/raw_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_raw_GPC.ipynb	results/gpc_models/raw_seeds/final_untuned.joblib	118	5.551115123125783e-17	ok
+ML_raw_KNN.ipynb	results/knn_models/raw_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_raw_KNN.ipynb	results/knn_models/raw_seeds/final_untuned.joblib	118	0.0	ok
+ML_raw_RandomForest_OOB.ipynb	results/rf_models/raw_oob_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_raw_RandomForest_OOB.ipynb	results/rf_models/raw_oob_seeds/final_untuned.joblib	118	1.1102230246251565e-16	ok
+ML_raw_XGBoost.ipynb	results/xgb_models/raw_seeds/final_tuned.joblib	118	2.971496582127031e-08	ok (float noise)
+ML_raw_XGBoost.ipynb	results/xgb_models/raw_seeds/final_untuned.joblib	118	2.9763031039742316e-08	ok (float noise)
+ML_raw_ElasticNet.ipynb	results/en_models/raw_seeds/final_ridge.joblib	118	1.1102230246251565e-16	ok
+ML_raw_ElasticNet.ipynb	results/en_models/raw_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_raw_ElasticNet.ipynb	results/en_models/raw_seeds/final_unpenalized.joblib	118	1.1102230246251565e-16	ok
+ML_raw_ElasticNet.ipynb	results/en_models/raw_seeds/final_untuned.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_ElasticNet.ipynb	results/en_models/FA_M4_seeds/final_ridge.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_ElasticNet.ipynb	results/en_models/FA_M4_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_ElasticNet.ipynb	results/en_models/FA_M4_seeds/final_unpenalized.joblib	118	1.1102230246251565e-16	ok
+ML_FA_M4_ElasticNet.ipynb	results/en_models/FA_M4_seeds/final_untuned.joblib	118	1.1102230246251565e-16	ok
+ML_FMM_M4_ElasticNet.ipynb	results/en_models/FMM_M4_seeds/final_ridge.joblib	118	1.1102230246251565e-16	ok
+ML_FMM_M4_ElasticNet.ipynb	results/en_models/FMM_M4_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_FMM_M4_ElasticNet.ipynb	results/en_models/FMM_M4_seeds/final_unpenalized.joblib	118	1.1102230246251565e-16	ok
+ML_FMM_M4_ElasticNet.ipynb	results/en_models/FMM_M4_seeds/final_untuned.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_all_ElasticNet.ipynb	results/en_models/PCA_seeds/final_ridge.joblib	118	8.326672684688674e-17	ok
+ML_PCA_all_ElasticNet.ipynb	results/en_models/PCA_seeds/final_tuned.joblib	118	5.551115123125783e-17	ok
+ML_PCA_all_ElasticNet.ipynb	results/en_models/PCA_seeds/final_unpenalized.joblib	118	8.326672684688674e-17	ok
+ML_PCA_all_ElasticNet.ipynb	results/en_models/PCA_seeds/final_untuned.joblib	118	8.326672684688674e-17	ok
+ML_PCA_vif_ElasticNet.ipynb	results/en_models/PCA_vif_seeds/final_ridge.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_vif_ElasticNet.ipynb	results/en_models/PCA_vif_seeds/final_tuned.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_vif_ElasticNet.ipynb	results/en_models/PCA_vif_seeds/final_unpenalized.joblib	118	1.1102230246251565e-16	ok
+ML_PCA_vif_ElasticNet.ipynb	results/en_models/PCA_vif_seeds/final_untuned.joblib	118	1.1102230246251565e-16	ok

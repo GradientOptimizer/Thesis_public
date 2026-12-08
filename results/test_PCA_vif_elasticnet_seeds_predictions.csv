@@ -1,0 +1,473 @@
+feature_set,model,patient_id,y,p
+PCA-vif,"elastic net, untuned",EX-286,0,0.3645058412158423
+PCA-vif,"elastic net, untuned",TV-058,0,0.4179901855700889
+PCA-vif,"elastic net, untuned",EX-297,1,0.15620677303756106
+PCA-vif,"elastic net, untuned",EX-197,0,0.1908484037057466
+PCA-vif,"elastic net, untuned",TV-051,0,0.2740611164263611
+PCA-vif,"elastic net, untuned",EX-123,0,0.17507273744757726
+PCA-vif,"elastic net, untuned",EX-057,0,0.10604819113188348
+PCA-vif,"elastic net, untuned",EX-162,1,0.23337139833188664
+PCA-vif,"elastic net, untuned",TV-239,0,0.10013073377974974
+PCA-vif,"elastic net, untuned",TV-181,1,0.7133055515761249
+PCA-vif,"elastic net, untuned",EX-083,0,0.4449507376015918
+PCA-vif,"elastic net, untuned",TV-228,0,0.29311919235339495
+PCA-vif,"elastic net, untuned",EX-126,1,0.8354889675724693
+PCA-vif,"elastic net, untuned",EX-159,0,0.04915990184282424
+PCA-vif,"elastic net, untuned",TV-200,0,0.18217723830832339
+PCA-vif,"elastic net, untuned",TV-203,1,0.47763446598560083
+PCA-vif,"elastic net, untuned",TV-090,1,0.5304179606849234
+PCA-vif,"elastic net, untuned",TV-042,0,0.49636464279156733
+PCA-vif,"elastic net, untuned",EX-122,1,0.7739598974976328
+PCA-vif,"elastic net, untuned",TV-172,0,0.47717199994758247
+PCA-vif,"elastic net, untuned",TV-149,0,0.33444333963889766
+PCA-vif,"elastic net, untuned",EX-280,1,0.5277024138324511
+PCA-vif,"elastic net, untuned",EX-093,1,0.9539277380819408
+PCA-vif,"elastic net, untuned",EX-128,0,0.5684227062244307
+PCA-vif,"elastic net, untuned",TV-202,1,0.1186777603731136
+PCA-vif,"elastic net, untuned",TV-112,0,0.6432073502096117
+PCA-vif,"elastic net, untuned",EX-137,0,0.09865102166280115
+PCA-vif,"elastic net, untuned",TV-253,0,0.04712454360865708
+PCA-vif,"elastic net, untuned",EX-158,0,0.45812607103178693
+PCA-vif,"elastic net, untuned",TV-118,0,0.3581473813018805
+PCA-vif,"elastic net, untuned",EX-281,0,0.07671528171539076
+PCA-vif,"elastic net, untuned",EX-052,0,0.4482921220927561
+PCA-vif,"elastic net, untuned",TV-175,0,0.12681460431370986
+PCA-vif,"elastic net, untuned",EX-195,0,0.20033785188573053
+PCA-vif,"elastic net, untuned",EX-026,1,0.21495630607541125
+PCA-vif,"elastic net, untuned",EX-174,0,0.09309452819304918
+PCA-vif,"elastic net, untuned",EX-249,0,0.12913441133034656
+PCA-vif,"elastic net, untuned",EX-160,1,0.36448526014176386
+PCA-vif,"elastic net, untuned",EX-139,0,0.7869453650520496
+PCA-vif,"elastic net, untuned",TV-056,0,0.5787716028341934
+PCA-vif,"elastic net, untuned",TV-230,0,0.34238131002072153
+PCA-vif,"elastic net, untuned",TV-283,1,0.17911899239564302
+PCA-vif,"elastic net, untuned",EX-236,0,0.21785703619893218
+PCA-vif,"elastic net, untuned",EX-181,0,0.08335511449640985
+PCA-vif,"elastic net, untuned",EX-220,1,0.6678355300519494
+PCA-vif,"elastic net, untuned",EX-213,0,0.2308630116394845
+PCA-vif,"elastic net, untuned",TV-277,1,0.8544518034106752
+PCA-vif,"elastic net, untuned",TV-155,0,0.15861052242377918
+PCA-vif,"elastic net, untuned",EX-146,0,0.1457579694059471
+PCA-vif,"elastic net, untuned",EX-094,1,0.5231721197481287
+PCA-vif,"elastic net, untuned",TV-197,1,0.9249196683494223
+PCA-vif,"elastic net, untuned",EX-238,1,0.49818759040175226
+PCA-vif,"elastic net, untuned",TV-147,0,0.6850863064022775
+PCA-vif,"elastic net, untuned",EX-155,1,0.9373408298528987
+PCA-vif,"elastic net, untuned",TV-102,0,0.4445791483264187
+PCA-vif,"elastic net, untuned",EX-091,1,0.27620845717603154
+PCA-vif,"elastic net, untuned",EX-201,0,0.20967321234114128
+PCA-vif,"elastic net, untuned",EX-028,1,0.7825406499193244
+PCA-vif,"elastic net, untuned",TV-217,1,0.558906628385138
+PCA-vif,"elastic net, untuned",TV-234,1,0.3799451502770021
+PCA-vif,"elastic net, untuned",EX-077,1,0.643711827223712
+PCA-vif,"elastic net, untuned",TV-067,0,0.19802251110830443
+PCA-vif,"elastic net, untuned",EX-294,0,0.1906815418898633
+PCA-vif,"elastic net, untuned",TV-167,1,0.8009872488346254
+PCA-vif,"elastic net, untuned",EX-239,0,0.11800574457507118
+PCA-vif,"elastic net, untuned",TV-164,1,0.1974635657025528
+PCA-vif,"elastic net, untuned",EX-101,1,0.9017913603749692
+PCA-vif,"elastic net, untuned",TV-156,1,0.6048167971825565
+PCA-vif,"elastic net, untuned",EX-047,0,0.28723626963344506
+PCA-vif,"elastic net, untuned",EX-039,1,0.3227810978518569
+PCA-vif,"elastic net, untuned",TV-061,0,0.15944849066094333
+PCA-vif,"elastic net, untuned",EX-233,1,0.21505163277013276
+PCA-vif,"elastic net, untuned",TV-003,1,0.8651778786841233
+PCA-vif,"elastic net, untuned",TV-219,1,0.9160527747108695
+PCA-vif,"elastic net, untuned",EX-192,1,0.41486806561974154
+PCA-vif,"elastic net, untuned",TV-046,0,0.47732611402986136
+PCA-vif,"elastic net, untuned",TV-035,1,0.1016087290651895
+PCA-vif,"elastic net, untuned",EX-261,0,0.24149998036242684
+PCA-vif,"elastic net, untuned",EX-013,0,0.39930764626939763
+PCA-vif,"elastic net, untuned",TV-134,0,0.3642894348775046
+PCA-vif,"elastic net, untuned",TV-036,0,0.1272715067037763
+PCA-vif,"elastic net, untuned",TV-012,1,0.2256226561520096
+PCA-vif,"elastic net, untuned",TV-223,0,0.34129801116083797
+PCA-vif,"elastic net, untuned",EX-279,1,0.9144509373742691
+PCA-vif,"elastic net, untuned",EX-215,1,0.5648956056272066
+PCA-vif,"elastic net, untuned",TV-214,1,0.7822137638454866
+PCA-vif,"elastic net, untuned",EX-283,0,0.41714757946000974
+PCA-vif,"elastic net, untuned",TV-120,0,0.3649057871306839
+PCA-vif,"elastic net, untuned",TV-272,0,0.6002575652847926
+PCA-vif,"elastic net, untuned",EX-145,0,0.27814925726871725
+PCA-vif,"elastic net, untuned",EX-250,0,0.24960084252468795
+PCA-vif,"elastic net, untuned",TV-279,0,0.4146018984300189
+PCA-vif,"elastic net, untuned",TV-017,1,0.9222485979071883
+PCA-vif,"elastic net, untuned",EX-299,1,0.9101569181161793
+PCA-vif,"elastic net, untuned",TV-055,1,0.8524148223953881
+PCA-vif,"elastic net, untuned",TV-201,0,0.24990531107836253
+PCA-vif,"elastic net, untuned",EX-062,0,0.2324626246470462
+PCA-vif,"elastic net, untuned",TV-289,0,0.2481225419253329
+PCA-vif,"elastic net, untuned",EX-042,0,0.5604329056711184
+PCA-vif,"elastic net, untuned",TV-271,1,0.3453582519900389
+PCA-vif,"elastic net, untuned",EX-131,0,0.24804052659134862
+PCA-vif,"elastic net, untuned",EX-104,0,0.26113510080546504
+PCA-vif,"elastic net, untuned",EX-295,1,0.8407223142247692
+PCA-vif,"elastic net, untuned",TV-195,1,0.8853877881131027
+PCA-vif,"elastic net, untuned",TV-163,0,0.3618116478841229
+PCA-vif,"elastic net, untuned",TV-010,1,0.8162633571521344
+PCA-vif,"elastic net, untuned",TV-084,1,0.6628220068904543
+PCA-vif,"elastic net, untuned",EX-058,1,0.9144430707713069
+PCA-vif,"elastic net, untuned",EX-055,0,0.29917363773039485
+PCA-vif,"elastic net, untuned",TV-129,0,0.14925399231580236
+PCA-vif,"elastic net, untuned",TV-165,1,0.31485817208777683
+PCA-vif,"elastic net, untuned",TV-037,0,0.33916393926749794
+PCA-vif,"elastic net, untuned",TV-266,1,0.2907471027904011
+PCA-vif,"elastic net, untuned",EX-066,0,0.659086149954934
+PCA-vif,"elastic net, untuned",TV-121,0,0.6116235564413504
+PCA-vif,"elastic net, untuned",TV-231,0,0.1738281411606716
+PCA-vif,"elastic net, untuned",TV-232,1,0.15508584438879722
+PCA-vif,"elastic net, untuned",TV-182,1,0.8824482983687765
+PCA-vif,"elastic net, tuned",EX-286,0,0.36058815485877016
+PCA-vif,"elastic net, tuned",TV-058,0,0.42299436140406826
+PCA-vif,"elastic net, tuned",EX-297,1,0.15100392835058624
+PCA-vif,"elastic net, tuned",EX-197,0,0.18586692709745709
+PCA-vif,"elastic net, tuned",TV-051,0,0.2649331734328227
+PCA-vif,"elastic net, tuned",EX-123,0,0.16677674465036046
+PCA-vif,"elastic net, tuned",EX-057,0,0.10111088829006451
+PCA-vif,"elastic net, tuned",EX-162,1,0.22696668528585406
+PCA-vif,"elastic net, tuned",TV-239,0,0.09416632263084196
+PCA-vif,"elastic net, tuned",TV-181,1,0.7226210078377303
+PCA-vif,"elastic net, tuned",EX-083,0,0.44095549684809626
+PCA-vif,"elastic net, tuned",TV-228,0,0.2899343752669138
+PCA-vif,"elastic net, tuned",EX-126,1,0.8406422876487833
+PCA-vif,"elastic net, tuned",EX-159,0,0.04681777800433686
+PCA-vif,"elastic net, tuned",TV-200,0,0.1732179113504268
+PCA-vif,"elastic net, tuned",TV-203,1,0.48057505527201283
+PCA-vif,"elastic net, tuned",TV-090,1,0.5316125527354981
+PCA-vif,"elastic net, tuned",TV-042,0,0.5022030747157024
+PCA-vif,"elastic net, tuned",EX-122,1,0.7818722180342432
+PCA-vif,"elastic net, tuned",TV-172,0,0.472354039195367
+PCA-vif,"elastic net, tuned",TV-149,0,0.3284822880472651
+PCA-vif,"elastic net, tuned",EX-280,1,0.5266617503033014
+PCA-vif,"elastic net, tuned",EX-093,1,0.9588233415541786
+PCA-vif,"elastic net, tuned",EX-128,0,0.5708191704790097
+PCA-vif,"elastic net, tuned",TV-202,1,0.11305596397836351
+PCA-vif,"elastic net, tuned",TV-112,0,0.6535585906611017
+PCA-vif,"elastic net, tuned",EX-137,0,0.09248826371280551
+PCA-vif,"elastic net, tuned",TV-253,0,0.04336127074298067
+PCA-vif,"elastic net, tuned",EX-158,0,0.4606790827857529
+PCA-vif,"elastic net, tuned",TV-118,0,0.35497959949875885
+PCA-vif,"elastic net, tuned",EX-281,0,0.07297309540626687
+PCA-vif,"elastic net, tuned",EX-052,0,0.4472407260711006
+PCA-vif,"elastic net, tuned",TV-175,0,0.11965966441274306
+PCA-vif,"elastic net, tuned",EX-195,0,0.19335403992395586
+PCA-vif,"elastic net, tuned",EX-026,1,0.20789437051527415
+PCA-vif,"elastic net, tuned",EX-174,0,0.08753965904460255
+PCA-vif,"elastic net, tuned",EX-249,0,0.1200610694496621
+PCA-vif,"elastic net, tuned",EX-160,1,0.36669958245412565
+PCA-vif,"elastic net, tuned",EX-139,0,0.796959098906115
+PCA-vif,"elastic net, tuned",TV-056,0,0.5799278888243077
+PCA-vif,"elastic net, tuned",TV-230,0,0.33977972205324813
+PCA-vif,"elastic net, tuned",TV-283,1,0.16795400795272167
+PCA-vif,"elastic net, tuned",EX-236,0,0.21200260492396972
+PCA-vif,"elastic net, tuned",EX-181,0,0.07810538830879085
+PCA-vif,"elastic net, tuned",EX-220,1,0.6768863300725102
+PCA-vif,"elastic net, tuned",EX-213,0,0.2290832451070231
+PCA-vif,"elastic net, tuned",TV-277,1,0.863093814250091
+PCA-vif,"elastic net, tuned",TV-155,0,0.1489627988135814
+PCA-vif,"elastic net, tuned",EX-146,0,0.14178563082243534
+PCA-vif,"elastic net, tuned",EX-094,1,0.5223384489658006
+PCA-vif,"elastic net, tuned",TV-197,1,0.9308720104464002
+PCA-vif,"elastic net, tuned",EX-238,1,0.5030498709965685
+PCA-vif,"elastic net, tuned",TV-147,0,0.6944287857288127
+PCA-vif,"elastic net, tuned",EX-155,1,0.9429898266390846
+PCA-vif,"elastic net, tuned",TV-102,0,0.44063363309202264
+PCA-vif,"elastic net, tuned",EX-091,1,0.26941903418127555
+PCA-vif,"elastic net, tuned",EX-201,0,0.20035551400378773
+PCA-vif,"elastic net, tuned",EX-028,1,0.7872374876967136
+PCA-vif,"elastic net, tuned",TV-217,1,0.559294463712533
+PCA-vif,"elastic net, tuned",TV-234,1,0.38084208625965377
+PCA-vif,"elastic net, tuned",EX-077,1,0.6517565221026418
+PCA-vif,"elastic net, tuned",TV-067,0,0.1943571970129276
+PCA-vif,"elastic net, tuned",EX-294,0,0.18422699081365768
+PCA-vif,"elastic net, tuned",TV-167,1,0.8113433264599258
+PCA-vif,"elastic net, tuned",EX-239,0,0.11163019645381965
+PCA-vif,"elastic net, tuned",TV-164,1,0.19440511557504303
+PCA-vif,"elastic net, tuned",EX-101,1,0.9093693754070665
+PCA-vif,"elastic net, tuned",TV-156,1,0.6091433821680184
+PCA-vif,"elastic net, tuned",EX-047,0,0.28309181251306537
+PCA-vif,"elastic net, tuned",EX-039,1,0.31987505986901626
+PCA-vif,"elastic net, tuned",TV-061,0,0.15326712365085782
+PCA-vif,"elastic net, tuned",EX-233,1,0.2071243551705574
+PCA-vif,"elastic net, tuned",TV-003,1,0.8740661376813406
+PCA-vif,"elastic net, tuned",TV-219,1,0.9228728821286358
+PCA-vif,"elastic net, tuned",EX-192,1,0.4027471425378554
+PCA-vif,"elastic net, tuned",TV-046,0,0.4795120103891023
+PCA-vif,"elastic net, tuned",TV-035,1,0.0948667227891015
+PCA-vif,"elastic net, tuned",EX-261,0,0.2370405013996579
+PCA-vif,"elastic net, tuned",EX-013,0,0.3984451519707331
+PCA-vif,"elastic net, tuned",TV-134,0,0.36230521936452176
+PCA-vif,"elastic net, tuned",TV-036,0,0.1200745540033962
+PCA-vif,"elastic net, tuned",TV-012,1,0.22092121781828036
+PCA-vif,"elastic net, tuned",TV-223,0,0.3372482344226921
+PCA-vif,"elastic net, tuned",EX-279,1,0.919482483168857
+PCA-vif,"elastic net, tuned",EX-215,1,0.5762760561149678
+PCA-vif,"elastic net, tuned",TV-214,1,0.7903397082453882
+PCA-vif,"elastic net, tuned",EX-283,0,0.4166163596015142
+PCA-vif,"elastic net, tuned",TV-120,0,0.3623063961521966
+PCA-vif,"elastic net, tuned",TV-272,0,0.6080842520238658
+PCA-vif,"elastic net, tuned",EX-145,0,0.2764494071338043
+PCA-vif,"elastic net, tuned",EX-250,0,0.24510338460616599
+PCA-vif,"elastic net, tuned",TV-279,0,0.4201866234836413
+PCA-vif,"elastic net, tuned",TV-017,1,0.9287129706478736
+PCA-vif,"elastic net, tuned",EX-299,1,0.9171110118199364
+PCA-vif,"elastic net, tuned",TV-055,1,0.8640462227882711
+PCA-vif,"elastic net, tuned",TV-201,0,0.24583471459657913
+PCA-vif,"elastic net, tuned",EX-062,0,0.22794766789264245
+PCA-vif,"elastic net, tuned",TV-289,0,0.23652178404705185
+PCA-vif,"elastic net, tuned",EX-042,0,0.5729769621978332
+PCA-vif,"elastic net, tuned",TV-271,1,0.3436323537459182
+PCA-vif,"elastic net, tuned",EX-131,0,0.24239403696994238
+PCA-vif,"elastic net, tuned",EX-104,0,0.25649807887141357
+PCA-vif,"elastic net, tuned",EX-295,1,0.8479828154383784
+PCA-vif,"elastic net, tuned",TV-195,1,0.8933858030012615
+PCA-vif,"elastic net, tuned",TV-163,0,0.36052532392486153
+PCA-vif,"elastic net, tuned",TV-010,1,0.8244882284923079
+PCA-vif,"elastic net, tuned",TV-084,1,0.6719306936938954
+PCA-vif,"elastic net, tuned",EX-058,1,0.9207921819968273
+PCA-vif,"elastic net, tuned",EX-055,0,0.30042873736601755
+PCA-vif,"elastic net, tuned",TV-129,0,0.14247226181805078
+PCA-vif,"elastic net, tuned",TV-165,1,0.3101977683670023
+PCA-vif,"elastic net, tuned",TV-037,0,0.34507900480874404
+PCA-vif,"elastic net, tuned",TV-266,1,0.28572431527824055
+PCA-vif,"elastic net, tuned",EX-066,0,0.6650591931787082
+PCA-vif,"elastic net, tuned",TV-121,0,0.6140747588053161
+PCA-vif,"elastic net, tuned",TV-231,0,0.16732821947738422
+PCA-vif,"elastic net, tuned",TV-232,1,0.1491402268253796
+PCA-vif,"elastic net, tuned",TV-182,1,0.8886482250268337
+PCA-vif,untuned ridge,EX-286,0,0.362834981851809
+PCA-vif,untuned ridge,TV-058,0,0.4238387607528242
+PCA-vif,untuned ridge,EX-297,1,0.15603917833435735
+PCA-vif,untuned ridge,EX-197,0,0.19007664783213968
+PCA-vif,untuned ridge,TV-051,0,0.2680198718170395
+PCA-vif,untuned ridge,EX-123,0,0.17117754924007522
+PCA-vif,untuned ridge,EX-057,0,0.10533337867262449
+PCA-vif,untuned ridge,EX-162,1,0.23094353891697783
+PCA-vif,untuned ridge,TV-239,0,0.09840248956679233
+PCA-vif,untuned ridge,TV-181,1,0.718885114512297
+PCA-vif,untuned ridge,EX-083,0,0.44023330316114645
+PCA-vif,untuned ridge,TV-228,0,0.29232268557164115
+PCA-vif,untuned ridge,EX-126,1,0.834705719536954
+PCA-vif,untuned ridge,EX-159,0,0.04991065951814149
+PCA-vif,untuned ridge,TV-200,0,0.17734455315638498
+PCA-vif,untuned ridge,TV-203,1,0.4782625105526359
+PCA-vif,untuned ridge,TV-090,1,0.5316205329525556
+PCA-vif,untuned ridge,TV-042,0,0.4991045007181881
+PCA-vif,untuned ridge,EX-122,1,0.7764855665764753
+PCA-vif,untuned ridge,TV-172,0,0.4750893360024784
+PCA-vif,untuned ridge,TV-149,0,0.33013572383075807
+PCA-vif,untuned ridge,EX-280,1,0.5243771652973025
+PCA-vif,untuned ridge,EX-093,1,0.9555115040748967
+PCA-vif,untuned ridge,EX-128,0,0.5657119441540668
+PCA-vif,untuned ridge,TV-202,1,0.1171191068602636
+PCA-vif,untuned ridge,TV-112,0,0.6471857939421429
+PCA-vif,untuned ridge,EX-137,0,0.0985456537712619
+PCA-vif,untuned ridge,TV-253,0,0.045825213170059234
+PCA-vif,untuned ridge,EX-158,0,0.4577002479955203
+PCA-vif,untuned ridge,TV-118,0,0.3570808880430085
+PCA-vif,untuned ridge,EX-281,0,0.0767196610591898
+PCA-vif,untuned ridge,EX-052,0,0.4489051572190679
+PCA-vif,untuned ridge,TV-175,0,0.12388164290505288
+PCA-vif,untuned ridge,EX-195,0,0.1993932463077223
+PCA-vif,untuned ridge,EX-026,1,0.21138115345263978
+PCA-vif,untuned ridge,EX-174,0,0.09023299433493943
+PCA-vif,untuned ridge,EX-249,0,0.1233766787781898
+PCA-vif,untuned ridge,EX-160,1,0.36736552440826836
+PCA-vif,untuned ridge,EX-139,0,0.7899935603164805
+PCA-vif,untuned ridge,TV-056,0,0.5776691719661623
+PCA-vif,untuned ridge,TV-230,0,0.3421426227749588
+PCA-vif,untuned ridge,TV-283,1,0.17161198023939944
+PCA-vif,untuned ridge,EX-236,0,0.21558826627739616
+PCA-vif,untuned ridge,EX-181,0,0.08214118407265217
+PCA-vif,untuned ridge,EX-220,1,0.6682865705765356
+PCA-vif,untuned ridge,EX-213,0,0.23085401836708394
+PCA-vif,untuned ridge,TV-277,1,0.857101119116445
+PCA-vif,untuned ridge,TV-155,0,0.15197170059683374
+PCA-vif,untuned ridge,EX-146,0,0.1465051209534662
+PCA-vif,untuned ridge,EX-094,1,0.5198808004878052
+PCA-vif,untuned ridge,TV-197,1,0.9264663198142575
+PCA-vif,untuned ridge,EX-238,1,0.5002528547821178
+PCA-vif,untuned ridge,TV-147,0,0.6890092231163639
+PCA-vif,untuned ridge,EX-155,1,0.938365550568893
+PCA-vif,untuned ridge,TV-102,0,0.43982538271314464
+PCA-vif,untuned ridge,EX-091,1,0.2741016726155686
+PCA-vif,untuned ridge,EX-201,0,0.20645012998441492
+PCA-vif,untuned ridge,EX-028,1,0.7812157525885544
+PCA-vif,untuned ridge,TV-217,1,0.5550552382745887
+PCA-vif,untuned ridge,TV-234,1,0.38060455130728243
+PCA-vif,untuned ridge,EX-077,1,0.6467336425097189
+PCA-vif,untuned ridge,TV-067,0,0.19816888397929278
+PCA-vif,untuned ridge,EX-294,0,0.18909332304143278
+PCA-vif,untuned ridge,TV-167,1,0.8026419045407454
+PCA-vif,untuned ridge,EX-239,0,0.11718369439271242
+PCA-vif,untuned ridge,TV-164,1,0.19871157264185932
+PCA-vif,untuned ridge,EX-101,1,0.9040473669952396
+PCA-vif,untuned ridge,TV-156,1,0.6006042520963701
+PCA-vif,untuned ridge,EX-047,0,0.28543753744983263
+PCA-vif,untuned ridge,EX-039,1,0.3207230744386487
+PCA-vif,untuned ridge,TV-061,0,0.1578231278901976
+PCA-vif,untuned ridge,EX-233,1,0.21114538833560603
+PCA-vif,untuned ridge,TV-003,1,0.8686124275502402
+PCA-vif,untuned ridge,TV-219,1,0.9172283624679624
+PCA-vif,untuned ridge,EX-192,1,0.4038522535112964
+PCA-vif,untuned ridge,TV-046,0,0.47849949851710344
+PCA-vif,untuned ridge,TV-035,1,0.09883088613794652
+PCA-vif,untuned ridge,EX-261,0,0.24246297799020564
+PCA-vif,untuned ridge,EX-013,0,0.4019632804516823
+PCA-vif,untuned ridge,TV-134,0,0.3650005825361606
+PCA-vif,untuned ridge,TV-036,0,0.1247581188915462
+PCA-vif,untuned ridge,TV-012,1,0.2259760086618194
+PCA-vif,untuned ridge,TV-223,0,0.3391808638904334
+PCA-vif,untuned ridge,EX-279,1,0.9151478079731614
+PCA-vif,untuned ridge,EX-215,1,0.5731495466639387
+PCA-vif,untuned ridge,TV-214,1,0.7826284206887422
+PCA-vif,untuned ridge,EX-283,0,0.41610307347774383
+PCA-vif,untuned ridge,TV-120,0,0.3623819214038737
+PCA-vif,untuned ridge,TV-272,0,0.6029340398143972
+PCA-vif,untuned ridge,EX-145,0,0.2807115471894898
+PCA-vif,untuned ridge,EX-250,0,0.2503466243130553
+PCA-vif,untuned ridge,TV-279,0,0.4195822008482987
+PCA-vif,untuned ridge,TV-017,1,0.9238443154956084
+PCA-vif,untuned ridge,EX-299,1,0.9117567262686468
+PCA-vif,untuned ridge,TV-055,1,0.8566974234763797
+PCA-vif,untuned ridge,TV-201,0,0.2489156103587098
+PCA-vif,untuned ridge,EX-062,0,0.2319946584480724
+PCA-vif,untuned ridge,TV-289,0,0.24070618402528265
+PCA-vif,untuned ridge,EX-042,0,0.5689967450089419
+PCA-vif,untuned ridge,TV-271,1,0.34645476039304524
+PCA-vif,untuned ridge,EX-131,0,0.24641202741244206
+PCA-vif,untuned ridge,EX-104,0,0.25998149533502185
+PCA-vif,untuned ridge,EX-295,1,0.8423106904889985
+PCA-vif,untuned ridge,TV-195,1,0.8886977584369635
+PCA-vif,untuned ridge,TV-163,0,0.36028611036341357
+PCA-vif,untuned ridge,TV-010,1,0.8155862720111701
+PCA-vif,untuned ridge,TV-084,1,0.6656055265314649
+PCA-vif,untuned ridge,EX-058,1,0.9166068948762102
+PCA-vif,untuned ridge,EX-055,0,0.3025625255667247
+PCA-vif,untuned ridge,TV-129,0,0.1478218775464873
+PCA-vif,untuned ridge,TV-165,1,0.31203343041210974
+PCA-vif,untuned ridge,TV-037,0,0.34551374816993025
+PCA-vif,untuned ridge,TV-266,1,0.28637833933022
+PCA-vif,untuned ridge,EX-066,0,0.6604993406400045
+PCA-vif,untuned ridge,TV-121,0,0.6076292562764055
+PCA-vif,untuned ridge,TV-231,0,0.17222960116709857
+PCA-vif,untuned ridge,TV-232,1,0.1536480429652017
+PCA-vif,untuned ridge,TV-182,1,0.8834630247893875
+PCA-vif,unpenalized,EX-286,0,0.3601986870830915
+PCA-vif,unpenalized,TV-058,0,0.42367026387643403
+PCA-vif,unpenalized,EX-297,1,0.15047935491651476
+PCA-vif,unpenalized,EX-197,0,0.18527519342914017
+PCA-vif,unpenalized,TV-051,0,0.2636939088381876
+PCA-vif,unpenalized,EX-123,0,0.1657314307605442
+PCA-vif,unpenalized,EX-057,0,0.10065036959127877
+PCA-vif,unpenalized,EX-162,1,0.22628628544387272
+PCA-vif,unpenalized,TV-239,0,0.09348979331644135
+PCA-vif,unpenalized,TV-181,1,0.7236009217688154
+PCA-vif,unpenalized,EX-083,0,0.4405274478218157
+PCA-vif,unpenalized,TV-228,0,0.2895297330388566
+PCA-vif,unpenalized,EX-126,1,0.8411409256757104
+PCA-vif,unpenalized,EX-159,0,0.046536826768761655
+PCA-vif,unpenalized,TV-200,0,0.17220097707964957
+PCA-vif,unpenalized,TV-203,1,0.4809338230462693
+PCA-vif,unpenalized,TV-090,1,0.531669957801341
+PCA-vif,unpenalized,TV-042,0,0.5029422545723049
+PCA-vif,unpenalized,EX-122,1,0.7826107989984976
+PCA-vif,unpenalized,TV-172,0,0.4720150012541375
+PCA-vif,unpenalized,TV-149,0,0.3277247766464557
+PCA-vif,unpenalized,EX-280,1,0.5264072364388729
+PCA-vif,unpenalized,EX-093,1,0.9593712870508856
+PCA-vif,unpenalized,EX-128,0,0.5714661090304883
+PCA-vif,unpenalized,TV-202,1,0.11244789668554299
+PCA-vif,unpenalized,TV-112,0,0.654830207876506
+PCA-vif,unpenalized,EX-137,0,0.09191431443146053
+PCA-vif,unpenalized,TV-253,0,0.042905685993134435
+PCA-vif,unpenalized,EX-158,0,0.46073494191852593
+PCA-vif,unpenalized,TV-118,0,0.3546098032850219
+PCA-vif,unpenalized,EX-281,0,0.07252863978659146
+PCA-vif,unpenalized,EX-052,0,0.4470466758002417
+PCA-vif,unpenalized,TV-175,0,0.11885940052656868
+PCA-vif,unpenalized,EX-195,0,0.1924915683328602
+PCA-vif,unpenalized,EX-026,1,0.20695724766307425
+PCA-vif,unpenalized,EX-174,0,0.08693266277427276
+PCA-vif,unpenalized,EX-249,0,0.11900681329417165
+PCA-vif,unpenalized,EX-160,1,0.36730118236686654
+PCA-vif,unpenalized,EX-139,0,0.7980357460021689
+PCA-vif,unpenalized,TV-056,0,0.5799057623662377
+PCA-vif,unpenalized,TV-230,0,0.33941303689899294
+PCA-vif,unpenalized,TV-283,1,0.16655424988834217
+PCA-vif,unpenalized,EX-236,0,0.21126208406808622
+PCA-vif,unpenalized,EX-181,0,0.07749843281905318
+PCA-vif,unpenalized,EX-220,1,0.6778583297149445
+PCA-vif,unpenalized,EX-213,0,0.2289169131170056
+PCA-vif,unpenalized,TV-277,1,0.8639617113322146
+PCA-vif,unpenalized,TV-155,0,0.14785563269375968
+PCA-vif,unpenalized,EX-146,0,0.14132502186752857
+PCA-vif,unpenalized,EX-094,1,0.5220802555598323
+PCA-vif,unpenalized,TV-197,1,0.9314323279856785
+PCA-vif,unpenalized,EX-238,1,0.5035371135801241
+PCA-vif,unpenalized,TV-147,0,0.6954037336869203
+PCA-vif,unpenalized,EX-155,1,0.9436456652571099
+PCA-vif,unpenalized,TV-102,0,0.4403296102311095
+PCA-vif,unpenalized,EX-091,1,0.2686584169719875
+PCA-vif,unpenalized,EX-201,0,0.19931362265413277
+PCA-vif,unpenalized,EX-028,1,0.7875385830745638
+PCA-vif,unpenalized,TV-217,1,0.5594007287121014
+PCA-vif,unpenalized,TV-234,1,0.38096081267625176
+PCA-vif,unpenalized,EX-077,1,0.6525490614206407
+PCA-vif,unpenalized,TV-067,0,0.19402767423656572
+PCA-vif,unpenalized,EX-294,0,0.18353542871872225
+PCA-vif,unpenalized,TV-167,1,0.8124287745695453
+PCA-vif,unpenalized,EX-239,0,0.11086694726236775
+PCA-vif,unpenalized,TV-164,1,0.19426276324250313
+PCA-vif,unpenalized,EX-101,1,0.910322808964735
+PCA-vif,unpenalized,TV-156,1,0.6096611094574225
+PCA-vif,unpenalized,EX-047,0,0.28250247322646915
+PCA-vif,unpenalized,EX-039,1,0.31967334137381187
+PCA-vif,unpenalized,TV-061,0,0.15241778214663493
+PCA-vif,unpenalized,EX-233,1,0.20613249624313185
+PCA-vif,unpenalized,TV-003,1,0.8750899751183965
+PCA-vif,unpenalized,TV-219,1,0.9236157484705737
+PCA-vif,unpenalized,EX-192,1,0.4010556852887301
+PCA-vif,unpenalized,TV-046,0,0.48001285652890086
+PCA-vif,unpenalized,TV-035,1,0.09408622482561396
+PCA-vif,unpenalized,EX-261,0,0.2366901361661122
+PCA-vif,unpenalized,EX-013,0,0.39853342892002264
+PCA-vif,unpenalized,TV-134,0,0.3618201117497931
+PCA-vif,unpenalized,TV-036,0,0.11929030320594569
+PCA-vif,unpenalized,TV-012,1,0.22034812884377147
+PCA-vif,unpenalized,TV-223,0,0.336890451820119
+PCA-vif,unpenalized,EX-279,1,0.9200409599161957
+PCA-vif,unpenalized,EX-215,1,0.5774709876410273
+PCA-vif,unpenalized,TV-214,1,0.7913979833061565
+PCA-vif,unpenalized,EX-283,0,0.41655710048552735
+PCA-vif,unpenalized,TV-120,0,0.36208377681408843
+PCA-vif,unpenalized,TV-272,0,0.6091100149882576
+PCA-vif,unpenalized,EX-145,0,0.2762984336991498
+PCA-vif,unpenalized,EX-250,0,0.24453896198673608
+PCA-vif,unpenalized,TV-279,0,0.42083415600144
+PCA-vif,unpenalized,TV-017,1,0.929424676929291
+PCA-vif,unpenalized,EX-299,1,0.9179280430189773
+PCA-vif,unpenalized,TV-055,1,0.8652731039822525
+PCA-vif,unpenalized,TV-201,0,0.24565786739872464
+PCA-vif,unpenalized,EX-062,0,0.2274331780109434
+PCA-vif,unpenalized,TV-289,0,0.2351459515848549
+PCA-vif,unpenalized,EX-042,0,0.574280264909333
+PCA-vif,unpenalized,TV-271,1,0.3435684635864456
+PCA-vif,unpenalized,EX-131,0,0.24172225187018184
+PCA-vif,unpenalized,EX-104,0,0.25600744049038504
+PCA-vif,unpenalized,EX-295,1,0.8487161437084855
+PCA-vif,unpenalized,TV-195,1,0.8943419701705776
+PCA-vif,unpenalized,TV-163,0,0.3602825064547553
+PCA-vif,unpenalized,TV-010,1,0.8253108630683978
+PCA-vif,unpenalized,TV-084,1,0.6729767088399063
+PCA-vif,unpenalized,EX-058,1,0.9215291740280339
+PCA-vif,unpenalized,EX-055,0,0.3006141974311761
+PCA-vif,unpenalized,TV-129,0,0.14161216697543907
+PCA-vif,unpenalized,TV-165,1,0.30941352977832093
+PCA-vif,unpenalized,TV-037,0,0.3457799681659572
+PCA-vif,unpenalized,TV-266,1,0.28513550665252113
+PCA-vif,unpenalized,EX-066,0,0.665861444533236
+PCA-vif,unpenalized,TV-121,0,0.6141247736134567
+PCA-vif,unpenalized,TV-231,0,0.16649237997703759
+PCA-vif,unpenalized,TV-232,1,0.1485374894147534
+PCA-vif,unpenalized,TV-182,1,0.8894232972004633
